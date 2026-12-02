@@ -15,11 +15,11 @@ flowchart TB
     subgraph Pub[design-standards]
         Skills[The design plugin's conventions and task]:::inside
     end
-    Layers[Layer plugins: personal, work, stack checklists]:::outside
-    Repo[A repository's designs folder or a wiki]:::outside
+    Layers[Other selected plugins]:::outside
+    Repo[Where the project keeps designs]:::outside
 
     Skills -->|1 tells the agent the level, contents and procedure| Agent
-    Layers -->|2 add floors, approvers and checklists| Agent
+    Layers -->|2 add floors, places and checklists| Agent
     Agent -->|3 proposes the level and writes the pages| Repo
     User -->|4 confirms the level and accepts each page| Repo
 
@@ -30,11 +30,11 @@ flowchart TB
 | # | What moves |
 | --- | --- |
 | 1 | The client loads `design`'s skills into the agent's session |
-| 2 | A selected layer plugin raises the floor or names the approvers, and each stack's `design-checklist` lists the decisions a design settles |
+| 2 | Another selected plugin may raise a floor or name where pages live, and a stack's `design-checklist` lists the decisions a design settles |
 | 3 | The agent proposes none, brief or full, and writes the requirements and the design where the project keeps them |
 | 4 | Only the user confirms a level and accepts a page; TJentic records it where it runs |
 
-To start, select `design@tjentic` from the [tjentic marketplace](https://github.com/tjentic/marketplace) in both clients' project settings. The `dev` plugin depends on it, so selecting `dev` installs it too.
+To start, select `design@tjentic` from the [tjentic marketplace](https://github.com/tjentic/marketplace) in both clients' project settings. Claude Code also installs it with `dev`, which depends on it; Codex installs no dependencies, so select it there yourself.
 
 Then ask for any change: the agent proposes its level before the first edit, and `design:write` takes it from there.
 
@@ -45,13 +45,13 @@ Each skill lives in full in its own folder. A convention is a rule set, and a ta
 | Skill | Kind | What it covers |
 | --- | --- | --- |
 | [`design:levels`](plugins/design/skills/conventions/levels/SKILL.md) | Convention | None, brief or full by blast radius; where the pages live; who chooses; acceptance; changing level |
-| [`design:requirements`](plugins/design/skills/conventions/requirements/SKILL.md) | Convention | The what and why, the vision, and linking a product owner's PRD |
+| [`design:requirements`](plugins/design/skills/conventions/requirements/SKILL.md) | Convention | The what and why of a change, and the vision |
 | [`design:approach`](plugins/design/skills/conventions/approach/SKILL.md) | Convention | The how: what a design contains at each level, its status, the docs each step updates, and freezing it once built |
 | [`design:write`](plugins/design/skills/tasks/write/SKILL.md) | Task | The procedure from level to built, with research scaled by level |
 
 ## What is not here
 
-- **Layer rules.** Stricter floors, approvers and Confluence at an employer are `work:designs`; lighter personal defaults are `personal:designs`; each stack's decisions are its own `design-checklist`.
+- **Rules for one setting.** Floors, approvers and places that apply only to some projects, such as an employer's, belong in the plugin for that setting, and each stack's decisions in its own `design-checklist`.
 - **Deterministic steps.** Recording a level or an acceptance, refusing code before acceptance and returning pull requests to draft are TJentic's, not an agent's to remember.
 
 ## Layout
