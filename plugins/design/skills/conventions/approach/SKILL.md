@@ -3,7 +3,7 @@ name: approach
 description: Use when writing or reviewing a design, the how of a change, or when checking its status, keeping it true while it is built and what happens to it and the docs once built.
 ---
 
-# Design
+# Design approach
 
 Owns what a design contains at each level, its status words, following other accepted designs, keeping it true until built, the docs each step updates, and what happens to it once built. How much design a change needs, where it lives and when it is accepted is `design:levels`; the what and why is `design:requirements`; the procedure is `design:write`.
 

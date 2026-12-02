@@ -34,6 +34,10 @@ flowchart TB
 | 3 | The agent proposes none, brief or full, and writes the requirements and the design where the project keeps them |
 | 4 | Only the user confirms a level and accepts a page; TJentic records it where it runs |
 
+To start, select `design@tjentic` from the [tjentic marketplace](https://github.com/tjentic/marketplace) in both clients' project settings. The `dev` plugin depends on it, so selecting `dev` installs it too.
+
+Then ask for any change: the agent proposes its level before the first edit, and `design:write` takes it from there.
+
 ## Using the skills
 
 Each skill lives in full in its own folder. A convention is a rule set, and a task is a procedure that needs judgement. A project's own instructions take precedence.
@@ -44,8 +48,6 @@ Each skill lives in full in its own folder. A convention is a rule set, and a ta
 | [`design:requirements`](plugins/design/skills/conventions/requirements/SKILL.md) | Convention | The what and why, the vision, and linking a product owner's PRD |
 | [`design:approach`](plugins/design/skills/conventions/approach/SKILL.md) | Convention | The how: what a design contains at each level, its status, the docs each step updates, and freezing it once built |
 | [`design:write`](plugins/design/skills/tasks/write/SKILL.md) | Task | The procedure from level to built, with research scaled by level |
-
-Select `design@tjentic` from the [tjentic marketplace](https://github.com/tjentic/marketplace) in both clients' project settings. The `dev` plugin depends on it, so selecting `dev` installs it too.
 
 ## What is not here
 

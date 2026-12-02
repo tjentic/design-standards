@@ -35,7 +35,7 @@ Owns the words "requirements" and "design", what a requirements page and a visio
 ### The vision
 
 - A product's standing what and why is its vision, the one living requirements document. It lives at the repository root as `VISION.md`, never in `designs/` and never under `docs/`. It holds what the product is, who it's for, its principles, non-goals and who owns what, each standing decision with a dated source, and open questions with owners. It never holds how the product is built or the status of work. Why: a vision is never built, so it can't be frozen like a design, and `docs/` holds only what is true now. A root file is found first. Source: Tommy, 2026-12-02.
-- The vision changes only by its owner's dated decision, and it has no design status. At an employer, link the product owner's vision or PRD instead. Source: Tommy, 2026-12-02.
+- The vision changes only by its owner's dated decision, and it has no design status. At an employer, link the product owner's vision or PRD instead. Why: the vision is the owner's standing intent, and a dated decision shows a reader which version of it a change answered. Source: Tommy, 2026-12-02.
 
 ### Lifecycle
 

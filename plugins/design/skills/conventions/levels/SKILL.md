@@ -32,8 +32,8 @@ Owns how much requirements and design a change needs before code: the blast-radi
 
 ### Where documents live
 
-- Requirements and designs live where the project's settings say. Otherwise in the repository's `designs/` folder, and never under `docs/`. At an employer, `work:designs` gives the place. Why: `docs/` tells a reader how the project works now, and a proposal there reads as fact. An employer's repository can't carry a line naming a personal place, so the location is a setting, not an instruction file. Source: Tommy, 2026-12-01 and 2026-12-02; [TJ Agents `work:design`](https://github.com/tj-agents/work/blob/4a05cc53dd081d25c48f3e787b899f2979da65c4/.agents/work/utility/design/SKILL.md).
-- A project that keeps designs elsewhere, such as a wiki, puts each under the feature or area it changes and follows that place's conventions for templates and statuses. Why: a project keeps the say over where its designs live. Source: Tommy, 2026-12-01.
+- Requirements and designs live where the project says: in its TJentic settings, or in its contributor instructions. Otherwise they go in the repository's `designs/` folder, and never under `docs/`. At an employer, `work:designs` gives the place. Why: `docs/` tells a reader how the project works now, and a proposal there reads as fact. A project keeps the say over where its designs live, and an employer's repository can't carry a line naming a personal place, so there the place comes from settings outside the repository. Source: Tommy, 2026-12-01 and 2026-12-02; [TJ Agents `work:design`](https://github.com/tj-agents/work/blob/4a05cc53dd081d25c48f3e787b899f2979da65c4/.agents/work/utility/design/SKILL.md).
+- A project that keeps designs elsewhere, such as a wiki, puts each under the feature or area it changes and follows that place's conventions for templates and statuses. Why: readers find a design beside the work it changes, in the form that place's readers expect. Source: Tommy, 2026-12-01.
 
 ### Who chooses
 
@@ -43,14 +43,14 @@ Owns how much requirements and design a change needs before code: the blast-radi
 ### Acceptance
 
 - No code is written for a brief or full change before its design is accepted, except a spike. Before that, research, spikes and the documents themselves are the only work. Why: the user's read is where gaps surface, and code written first anchors the design to it. Source: Tommy, 2026-12-02; [TJ Agents `company:design-first`](https://github.com/tj-agents/company/blob/db2ceba8edfd88aeb3210fea50bed8a1685caa79/plugins/company/skills/design-first/SKILL.md).
-- A document is accepted only by the user. Where TJentic runs, acceptance is TJentic's record of exactly which content the user accepted, and a page's status row mirrors that record. Without TJentic, it is the user's explicit go. Never set a status to accepted yourself. Why: any marker an agent can write can be forged, so a status row is not evidence. Source: Tommy, 2026-12-02.
-- Any change to an accepted document returns it to proposed until the user accepts it again. Why: an acceptance covers the content the user read, not a later one. Source: Tommy, 2026-12-02; [TJ Agents `company:design-first`](https://github.com/tj-agents/company/blob/db2ceba8edfd88aeb3210fea50bed8a1685caa79/plugins/company/skills/design-first/SKILL.md) step 5.
+- A document is accepted only by the user. Where TJentic runs, acceptance is TJentic's record of exactly which content the user accepted, and a page's status row mirrors that record. Without TJentic, it is the user's explicit go. Never set a status to Accepted yourself. Why: any marker an agent can write can be forged, so a status row is not evidence. Source: Tommy, 2026-12-02.
+- Any change to an accepted document returns it to Proposed until the user accepts it again. Why: an acceptance covers the content the user read, not a later one. Source: Tommy, 2026-12-02; [TJ Agents `company:design-first`](https://github.com/tj-agents/company/blob/db2ceba8edfd88aeb3210fea50bed8a1685caa79/plugins/company/skills/design-first/SKILL.md) step 5.
 
 ### Changing level mid-work
 
 - When the work finds new dependents or a one-way door, stop and propose the higher level, naming what you found. Once it is confirmed, the work returns to the first stage the new level needs that isn't accepted: a brief's requirements half becomes the full level's requirements page and is accepted again on its own. Why: the evidence that set the level has changed, and the user accepted less than the change now is. Source: Tommy, 2026-12-02.
-- Lowering the level needs the user's confirmation. Documents already accepted stay. Source: Tommy, 2026-12-02.
-- A changed approach at the same level updates the design, as `design:approach` says. Source: Tommy, 2026-12-02.
+- Lowering the level needs the user's confirmation. Documents already accepted stay. Why: the user confirmed the higher level, and an accepted page still records what was decided. Source: Tommy, 2026-12-02.
+- A changed approach at the same level keeps the level and updates the design, as `design:approach` says. Why: the blast radius is unchanged, only the how. Source: Tommy, 2026-12-02.
 
 ```text
 Request: fix a typo in the README. B1 yes, nothing else: "Level none: a docs fix, reverts cleanly."
@@ -64,4 +64,4 @@ Mid-work: the "internal" refactor turns out to change a file format another repo
 
 ## Check
 
-Before the first edit, check that the level was proposed with the factors that decide it, sits at or above every floor, and was confirmed. Check that no code for a brief or full change exists outside a spike before its design was accepted, that each document lives where the project's settings or `designs/` say and never under `docs/`, and that a document changed after acceptance was accepted again. When the work reveals a factor the level didn't count, check the level was raised before more code.
+Before the first edit, check that the level was proposed with the factors that decide it, sits at or above every floor, and was confirmed, or, without TJentic, that a level-none change met no objection. Check that no code for a brief or full change exists outside a spike before its design was accepted, that each document lives where the project's settings or `designs/` say and never under `docs/`, and that a document changed after acceptance was accepted again. When the work reveals a factor the level didn't count, check the level was raised before more code.
