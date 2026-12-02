@@ -1,17 +1,17 @@
 ---
 name: requirements
-description: Use when writing or reviewing the what and why of a change or a product, a vision page, or a requirements page that links a product owner's PRD.
+description: Use when writing or reviewing the what and why of a change or a product, a requirements page or a vision page.
 ---
 
 # Requirements
 
-Owns the words "requirements" and "design", what a requirements page and a vision contain, linking a product owner's PRD, and the lifecycle of each. Which changes need requirements and where they live is `design:levels`; the how is `design:approach`.
+Owns the words "requirements" and "design", what a requirements page and a vision contain, and the lifecycle of each. Which changes need requirements and where they live is `design:levels`; the how is `design:approach`.
 
 ## Agreed
 
 ### Terms
 
-- Call the what and why **requirements** and the how **design**. Never call ours a "PRD" or a "spec", and don't use "proposal" or "RFC" for either half. Why: "spec" means the what in some places and the how in others. A PRD belongs to a product owner, and a page an agent writes under that name at an employer reads as overriding theirs. "Proposal" and "RFC" cover both halves, and the split is the point. Source: Tommy, 2026-12-02; [Kiro specs](https://kiro.dev/docs/specs/) (`requirements.md` and `design.md`); [Spec Kit `specify`](https://github.com/github/spec-kit/blob/main/templates/commands/specify.md).
+- Call the what and why **requirements** and the how **design**. Never call ours a "PRD" or a "spec", and don't use "proposal" or "RFC" for either half. Why: "spec" means the what in some places and the how in others. "PRD" names a product-level document with a product manager behind it, which the requirements of one change are not. "Proposal" and "RFC" cover both halves, and the split is the point. Source: Tommy, 2026-12-02; [Kiro specs](https://kiro.dev/docs/specs/) (`requirements.md` and `design.md`); [Spec Kit `specify`](https://github.com/github/spec-kit/blob/main/templates/commands/specify.md).
 
 ### What requirements contain
 
@@ -20,22 +20,18 @@ Owns the words "requirements" and "design", what a requirements page and a visio
   - **Who it's for**: the users, readers or consumers affected.
   - **Goals**, as outcomes someone can observe.
   - **Non-goals**: what a reader might expect that is out.
-  - **Constraints**, such as working without a harness, on Windows, or without committing to an employer's repository.
+  - **Constraints**, such as working without a harness, on Windows, or without network access.
   - **Done when**: acceptance checks a person can observe. The design's tests come from these.
   - **Blast radius and proposed level**, naming the factors in `design:levels`.
-  - **Links**: the work item, the vision lines it serves, a product owner's PRD, incidents.
+  - **Links**: the work item, the vision lines it serves, any document it answers, and incidents.
   - **Open questions**, each with someone who will answer it.
 - Requirements name no module, type, library or file. A constraint that forces a choice, such as "must stay Python until the cutover", is stated as a constraint. Why: the what is accepted before the how is designed, and a mechanism in the requirements decides the design before anyone reviewed it. Source: Tommy, 2026-12-02; [Spec Kit](https://github.com/github/spec-kit/blob/main/templates/commands/specify.md) ("No implementation details").
 - At a full level, requirements fit on two pages. In a brief they are the first half of the one page, a few bullets under each part. Why: requirements are read and accepted in one sitting. Source: Tommy, 2026-12-02.
 
-### At an employer
-
-- A product owner's PRD stands in for the product requirements. Link it at the version you read, and never copy it. Our requirements page adds only what it leaves out: constraints, engineering non-goals and observable "done when" checks. Why: the PRD is the product owner's, and a copy drifts from it. Source: Tommy, 2026-12-02.
-
 ### The vision
 
 - A product's standing what and why is its vision, the one living requirements document. It lives at the repository root as `VISION.md`, never in `designs/` and never under `docs/`. It holds what the product is, who it's for, its principles, non-goals and who owns what, each standing decision with a dated source, and open questions with owners. It never holds how the product is built or the status of work. Why: a vision is never built, so it can't be frozen like a design, and `docs/` holds only what is true now. A root file is found first. Source: Tommy, 2026-12-02.
-- The vision changes only by its owner's dated decision, and it has no design status. At an employer, link the product owner's vision or PRD instead. Why: the vision is the owner's standing intent, and a dated decision shows a reader which version of it a change answered. Source: Tommy, 2026-12-02.
+- The vision changes only by its owner's dated decision, and it has no design status. Why: the vision is the owner's standing intent, and a dated decision shows a reader which version of it a change answered. Source: Tommy, 2026-12-02.
 
 ### Lifecycle
 
@@ -52,4 +48,4 @@ Not: "Add a serde_json Serialize impl to SessionView": that is design.
 
 ## Check
 
-For a requirements page, check that it covers each part above, names no module, type, library or file except as a stated constraint, links a product owner's PRD instead of copying it, and is accepted as `design:levels` says before its design is drafted at a full level. For a vision, check that it is the root `VISION.md`, holds no design status, build plan or step status, and dates each standing decision.
+For a requirements page, check that it covers each part above, names no module, type, library or file except as a stated constraint, and is accepted as `design:levels` says before its design is drafted at a full level. For a vision, check that it is the root `VISION.md`, holds no design status, build plan or step status, and dates each standing decision.
