@@ -1,0 +1,11 @@
+{
+  "author": {
+    "name": "Tommy Seery"
+  },
+  "description": "Decide how much requirements and design a change needs before code, what each contains, and write, review and get them accepted.",
+  "name": "design",
+  "skills": [
+    "./skills/conventions/",
+    "./skills/tasks/"
+  ]
+}
