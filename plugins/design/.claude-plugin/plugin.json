@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "design",
+  "description": "Decide how much requirements and design a change needs before code, what each contains, and write, review and get them accepted.",
+  "author": {
+    "name": "Tommy Seery"
+  },
+  "skills": [
+    "./skills/conventions/",
+    "./skills/tasks/"
+  ]
+}
