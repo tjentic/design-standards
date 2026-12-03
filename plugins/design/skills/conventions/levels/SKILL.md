@@ -26,7 +26,7 @@ Judge a change by these factors, not by its size:
 | **full** | A one-way door (B1 no, B3 yes or B5 yes); a new product, subsystem or crate structure; or several viable approaches with costly failure modes: a shared-database migration, a format others read across releases, a merge tool, removing a capability others use. | `designs/<change>/requirements.md`, then `designs/<change>/design.md` | The requirements first, then the design |
 
 - Use exactly these three levels. A spike, research code in a scratch worktree at any stage, is never merged and is not a level.
-- Put requirements and designs where the project's settings or contributor instructions say, or where a selected plugin names; otherwise in the repository's `designs/` folder. In a wiki or other outside place, put each under the feature or area it changes, following that place's templates and statuses.
+- Put requirements and designs where the project says, in its settings for the harness running the agent or its contributor instructions, or where a selected plugin names; otherwise in the repository's `designs/` folder. In a wiki or other outside place, put each under the feature or area it changes, following that place's templates and statuses.
 
 ### Choosing the level
 
