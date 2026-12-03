@@ -32,7 +32,7 @@ Owns how much requirements and design a change needs before code: the blast-radi
 
 ### Where documents live
 
-- Requirements and designs live where the project says: in its TJentic settings, or in its contributor instructions. A selected plugin may name the place instead. Otherwise they go in the repository's `designs/` folder, and never under `docs/`. Why: `docs/` tells a reader how the project works now, and a proposal there reads as fact. A project keeps the say over where its designs live. Source: Tommy, 2026-12-01 and 2026-12-02; [TJ Agents `work:design`](https://github.com/tj-agents/work/blob/4a05cc53dd081d25c48f3e787b899f2979da65c4/.agents/work/utility/design/SKILL.md).
+- Requirements and designs live where the project says: in its settings for the harness running the agent, or in its contributor instructions. A selected plugin may name the place instead. Otherwise they go in the repository's `designs/` folder, and never under `docs/`. Why: `docs/` tells a reader how the project works now, and a proposal there reads as fact. A project keeps the say over where its designs live. Source: Tommy, 2026-12-01 and 2026-12-02; [TJ Agents `work:design`](https://github.com/tj-agents/work/blob/4a05cc53dd081d25c48f3e787b899f2979da65c4/.agents/work/utility/design/SKILL.md).
 - A project that keeps designs elsewhere, such as a wiki, puts each under the feature or area it changes and follows that place's conventions for templates and statuses. Why: readers find a design beside the work it changes, in the form that place's readers expect. Source: Tommy, 2026-12-01.
 
 ### Who chooses
