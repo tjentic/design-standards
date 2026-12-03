@@ -37,7 +37,7 @@ Owns what a design contains at each level, its status words, following other acc
 
 ### Keeping it true
 
-- Until the design is built, when the approach changes, including through review, update the design and its change log before the code. The change returns it to Proposed until the user accepts it again, as `design:levels` says. Why: a design that disagrees with the code misleads the next reader. Source: [TJ Agents `company:design-first`](https://github.com/tj-agents/company/blob/db2ceba8edfd88aeb3210fea50bed8a1685caa79/plugins/company/skills/design-first/SKILL.md) step 5.
+- Until the design is built, when the approach changes, including through review, update the design and its change log before the code. The pull request lists the change for the user's acceptance, as `design:levels` says. Why: a design that disagrees with the code misleads the next reader. Source: [TJ Agents `company:design-first`](https://github.com/tj-agents/company/blob/db2ceba8edfd88aeb3210fea50bed8a1685caa79/plugins/company/skills/design-first/SKILL.md) step 5.
 - Each step's pull request updates the project's docs for what that step shipped, in the present tense, starting from the design's plan. The last step's pull request sets the design to Built with a link to those docs. Why: a reader learns how the project works from its docs, and docs that wait for the last step describe nothing during a long build. Source: Tommy, 2026-12-02; [PEP 1](https://peps.python.org/pep-0001/) ("Formal documentation of the expected behavior should be maintained elsewhere").
 
 ### Once it is built
