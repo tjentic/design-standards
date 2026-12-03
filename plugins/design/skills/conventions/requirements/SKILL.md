@@ -38,10 +38,10 @@ Owns the words "requirements" and "design", what a requirements page and a visio
 - A change's requirements are proposed, then accepted as `design:levels` says, then frozen with their design once it is built. They use the status words of `design:approach`. Why: the requirements record why the change was made as it stood when decided. Source: Tommy, 2026-12-02.
 
 ```text
-Problem: tj status prints only text, so the shell prompt parses it and breaks on every wording change.
+Problem: the status command prints only text, so the shell prompt parses it and breaks on every wording change.
 Goals: a script reads the session state without parsing prose.
 Non-goals: a stable schema for every field.
-Done when: `tj status --json | jq .state` prints the state; the text output is unchanged.
+Done when: `mytool status --json | jq .state` prints the state; the text output is unchanged.
 Level: brief (B2: scripts will depend on the format).
 Not: "Add a serde_json Serialize impl to SessionView": that is design.
 ```
