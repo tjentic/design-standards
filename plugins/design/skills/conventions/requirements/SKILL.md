@@ -7,15 +7,13 @@ description: Use when writing or reviewing the what and why of a change or a pro
 
 Owns the words "requirements" and "design", what a requirements page and a vision contain, and the lifecycle of each. Which changes need requirements and where they live is `design:levels`; the how is `design:approach`.
 
-## Agreed
-
 ### Terms
 
-- Call the what and why **requirements** and the how **design**. Never call ours a "PRD" or a "spec", and don't use "proposal" or "RFC" for either half. Why: "spec" means the what in some places and the how in others. "PRD" names a product-level document with a product manager behind it, which the requirements of one change are not. "Proposal" and "RFC" cover both halves, and the split is the point. Source: Tommy, 2026-12-02; [Kiro specs](https://kiro.dev/docs/specs/) (`requirements.md` and `design.md`); [Spec Kit `specify`](https://github.com/github/spec-kit/blob/main/templates/commands/specify.md).
+- Call the what and why **requirements** and the how **design**, in every document of ours; "PRD", "spec", "proposal" and "RFC" are not our words for either half.
 
 ### What requirements contain
 
-- A requirements page covers each of these, in plain words. Why: each part forces out one kind of gap before anyone designs. Source: Tommy, 2026-12-02.
+- A requirements page covers each of these, in plain words.
   - **The problem**, with evidence: what breaks today, an incident or a measurement.
   - **Who it's for**: the users, readers or consumers affected.
   - **Goals**, as outcomes someone can observe.
@@ -25,17 +23,17 @@ Owns the words "requirements" and "design", what a requirements page and a visio
   - **Blast radius and proposed level**, naming the factors in `design:levels`.
   - **Links**: the work item, the vision lines it serves, any document it answers, and incidents.
   - **Open questions**, each with someone who will answer it.
-- Requirements name no module, type, library or file. A constraint that forces a choice, such as "must stay Python until the cutover", is stated as a constraint. Why: the what is accepted before the how is designed, and a mechanism in the requirements decides the design before anyone reviewed it. Source: Tommy, 2026-12-02; [Spec Kit](https://github.com/github/spec-kit/blob/main/templates/commands/specify.md) ("No implementation details").
-- At a full level, requirements fit on two pages. In a brief they are the first half of the one page, a few bullets under each part. Why: requirements are read and accepted in one sitting. Source: Tommy, 2026-12-02.
+- Requirements stay at the level of what: modules, types, libraries and files belong to the design. A constraint that forces a choice, such as "must stay Python until the cutover", is stated as a constraint.
+- At a full level, requirements fit on two pages. In a brief they are the first half of the one page, a few bullets under each part.
 
 ### The vision
 
-- A product's standing what and why is its vision, the one living requirements document. It lives at the repository root as `VISION.md`, never in `designs/` and never under `docs/`. It holds what the product is, who it's for, its principles, non-goals and who owns what, each standing decision with a dated source, and open questions with owners. It never holds how the product is built or the status of work. Why: a vision is never built, so it can't be frozen like a design, and `docs/` holds only what is true now. A root file is found first. Source: Tommy, 2026-12-02.
-- The vision changes only by its owner's dated decision, and it has no design status. Why: the vision is the owner's standing intent, and a dated decision shows a reader which version of it a change answered. Source: Tommy, 2026-12-02.
+- A product's standing what and why is its vision, the one living requirements document, at the repository root as `VISION.md` (not in `designs/` or `docs/`). It holds what the product is, who it's for, its principles, non-goals and who owns what, each standing decision with a dated source, and open questions with owners. How the product is built and the status of work live elsewhere.
+- The vision changes only by its owner's dated decision, and it has no design status.
 
 ### Lifecycle
 
-- A change's requirements are proposed, then accepted as `design:levels` says, then frozen with their design once it is built. They use the status words of `design:approach`. Why: the requirements record why the change was made as it stood when decided. Source: Tommy, 2026-12-02.
+- A change's requirements are proposed, then accepted as `design:levels` says, then frozen with their design once it is built. They use the status words of `design:approach`.
 
 ```text
 Problem: the status command prints only text, so the shell prompt parses it and breaks on every wording change.
@@ -43,7 +41,7 @@ Goals: a script reads the session state without parsing prose.
 Non-goals: a stable schema for every field.
 Done when: `mytool status --json | jq .state` prints the state; the text output is unchanged.
 Level: brief (B2: scripts will depend on the format).
-Not: "Add a serde_json Serialize impl to SessionView": that is design.
+Design, not requirements: "Add a serde_json Serialize impl to SessionView".
 ```
 
 ## Check
