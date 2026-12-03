@@ -4,7 +4,7 @@ Read [README.md](README.md).
 
 `design` owns how requirements and designs are written before code, at any project and any employer. It is meant to load in every session of every repository, so keep its text short and generic: it names no employer, product manager or wiki. What a layer adds, such as stricter floors at an employer, belongs in that layer's publisher, such as `work`.
 
-Write each convention in full in the skill that applies it, `plugins/design/skills/conventions/<name>/SKILL.md`. A procedure that needs judgement goes in `skills/tasks/<name>/`. Frontmatter holds only `name` and `description`, and `name` equals the folder. Give each rule its reason and its source. A deterministic step, such as recording an acceptance or returning a pull request to draft, is not a skill: it is TJentic's, so list it as a gap instead of writing it.
+Write each convention in full in the skill that applies it, `plugins/design/skills/conventions/<name>/SKILL.md`. A procedure that needs judgement goes in `skills/tasks/<name>/`. Frontmatter holds only `name` and `description`, and `name` equals the folder. Write each rule as [template:writing](https://github.com/tjentic/plugin-template/blob/main/plugins/template/skills/conventions/writing/SKILL.md) says. A deterministic step, such as recording an acceptance or returning a pull request to draft, is not a skill: it is TJentic's, so list it as a gap instead of writing it.
 
 CI runs the plugin-template check. To run it locally, check out [plugin-template](https://github.com/tjentic/plugin-template) at the commit pinned in `.github/workflows/skills.yml` and run:
 
