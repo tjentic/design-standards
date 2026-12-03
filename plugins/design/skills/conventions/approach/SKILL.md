@@ -28,7 +28,7 @@ Owns what a design contains at each level, its status words, following other acc
 
 ### Status
 
-- A design's status is one of **Proposed**, **Accepted**, **Built**, **Superseded** or **Withdrawn**. Requirements use the same words. Where TJentic runs, the status row mirrors TJentic's record of acceptance; an agent never writes Accepted itself, as `design:levels` says. Why: one vocabulary lets a reader and a check tell where any page stands. Source: Tommy, 2026-12-02.
+- A design's status is one of **Proposed**, **Accepted**, **Built**, **Superseded** or **Withdrawn**. Requirements use the same words. Where the harness running the agent records acceptance, the status row mirrors its record; an agent never writes Accepted itself, as `design:levels` says. Why: one vocabulary lets a reader and a check tell where any page stands. Source: Tommy, 2026-12-02.
 
 ### Following accepted designs
 
