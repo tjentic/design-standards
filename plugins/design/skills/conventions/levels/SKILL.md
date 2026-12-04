@@ -5,11 +5,11 @@ description: Use before the first edit of any change, to choose whether it needs
 
 # Design levels
 
-Owns how much requirements and design a change needs before code: the blast-radius test, the levels, where their documents live, who chooses the level, floors, acceptance and changing level.
+Owns how much requirements and design a change needs before code: the levels, the blast-radius factors, where their documents live, who chooses the level, floors, acceptance and changing level.
 
 ### Blast radius
 
-Judge a change by these factors, not by its size:
+Judge a change by what it is and by these factors:
 
 - **B1 Reversibility**: does `git revert` alone undo it, with no data changed, nothing published and nothing sent?
 - **B2 Dependents**: does anything outside the change's own code rely on what it changes, such as a command, flag, config key, file format, API, a convention every session loads, or another repository or team?
@@ -21,17 +21,18 @@ Judge a change by these factors, not by its size:
 
 | Level | When | Documents | Accepted |
 | --- | --- | --- | --- |
-| **none** | B1 yes, B2 to B5 no, and one obvious approach: a typo, a docs fix, a test, an internal refactor covered by tests, a bug whose cause and fix are clear. | None: the work item's title states the change, and the level proposal gives a one-line reason. | By confirming the level |
-| **brief** | A two-way door (B1 yes, B3 and B5 no) with B2 or B4 yes, or more than one reasonable approach: a new command or flag, a convention change in a publisher, a new module or dependency, a user-visible behaviour change. | One page, `designs/<change>.md`: the requirements, then the design | Once, the whole page |
-| **full** | A one-way door (B1 no, B3 yes or B5 yes); a new product, subsystem or crate structure; or several viable approaches with costly failure modes: a shared-database migration, a format others read across releases, a merge tool, removing a capability others use. | `designs/<change>/requirements.md`, then `designs/<change>/design.md` | The requirements first, then the design |
+| **none** | Any two-way door (B1 yes, B3 and B5 no) outside the brief and full rows, whoever depends on it (B2, B4): a story, a task, a typo, a docs fix, a test, a bug, a convention change, a new flag, an internal refactor covered by tests. | None: the work item's title states the change, and the level line gives a one-line reason. | Nothing to accept |
+| **brief** | A two-way door (B1 yes, B3 and B5 no) that is a new feature, a large refactor, or a change others will build on, with several reasonable approaches: a new subsystem, a new dependency, a new file format. | One page, `designs/<change>.md`: the requirements, then the design | Once, the whole page |
+| **full** | A critical or hard-to-undo decision (B1 no, B3 yes or B5 yes); a new product or crate structure; or several viable approaches with costly failure modes: a shared-database migration, a format others read across releases, a merge tool, removing a capability others use. | `designs/<change>/requirements.md`, then `designs/<change>/design.md` | The requirements first, then the design |
 
 - Use exactly these three levels. A spike, research code in a scratch worktree at any stage, is never merged and is not a level.
 - Put requirements and designs where the project says, in its settings for the harness running the agent or its contributor instructions, or where a selected plugin names; otherwise in the repository's `designs/` folder. In a wiki or other outside place, put each under the feature or area it changes, following that place's templates and statuses.
 
 ### Choosing the level
 
-- Propose the level before the first edit, in one line naming the factors that decide it, at or above every floor. The user confirms or changes it. Where the harness running the agent takes proposals and confirmations, both go through it and only the user confirms. Without one, a level-none change proceeds unless the user objects, and accepting a brief or full page confirms its level.
-- A floor is a minimum level for a kind of work, set by a selected plugin or the project's settings. The user may lower the level for one change by saying so, through the harness where it takes confirmations. The user's word outranks the project's settings, and those outrank a plugin.
+- Judge the level yourself from the table and state it in one line before the first edit, naming what the change is and its deciding factors, at or above every floor. At none, start without asking.
+- For a brief or full level, the user confirms or changes it. Where the harness running the agent takes proposals and confirmations, both go through it and only the user confirms. Without one, accepting the page confirms its level.
+- A floor is a minimum level for a kind of work, set by a selected plugin, such as a personal or work one, or the project's settings. An accepted design that decides a change's whole approach meets its floor. The user may raise or lower the level for one change by saying so, at any time, through the harness where it takes confirmations. The user's word outranks the project's settings, and those outrank a plugin.
 
 ### Acceptance
 
@@ -41,16 +42,17 @@ Judge a change by these factors, not by its size:
 
 ### Changing level
 
-- When the work finds new dependents or a one-way door, stop and propose the higher level, naming what you found. Once it is confirmed, return to the first stage the new level needs that isn't accepted: a brief's requirements half becomes the full level's requirements page, accepted again on its own.
+- When the work turns out to meet a higher level's row, stop and propose that level, naming what you found. Once it is confirmed, return to the first stage the new level needs that isn't accepted: a brief's requirements half becomes the full level's requirements page, accepted again on its own.
 - Lower a level only with the user's confirmation; documents already accepted stay.
 - A changed approach at the same level keeps the level and updates the design, as `design:approach` says.
 
 ```text
 "Level none: a README typo; reverts cleanly."
-"Level brief: a new --json flag that scripts will read (B2)."
-"Raising to brief: the cache format turns out to be read by another repository (B2)."
+"Level none: a new --json flag scripts will read (B2); one clear approach."
+"Level brief: a new export feature with several reasonable formats others will build on (B2)."
+"Raising to full: the cache turns out to be data another repository reads across releases (B3)."
 ```
 
 ## Check
 
-Check that the level was proposed with its factors, at or above every floor, and confirmed; that code beyond a spike followed acceptance; and that a document changed after acceptance, or a newly found factor, was dealt with before more code.
+Check that the level was stated with what the change is and its factors, at or above every floor unless the user lowered it; that a first judgement of none was not asked about, and every brief or full level, raise and lowering was confirmed; that at brief or full, code beyond a spike followed acceptance; and that a document changed after acceptance, or work found to meet a higher level's row, was dealt with before more code.

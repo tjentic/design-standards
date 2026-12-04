@@ -7,8 +7,8 @@ description: Use to take a change from its level through requirements and design
 
 Follow these steps for every change, before its first edit.
 
-1. **Look for accepted designs** that decide any part of the change's approach, and link each. If they decide all of it and the change departs from none, propose level none, naming them, as step 2 says, then go to step 8. A departure follows the rule for a changed approach in `design:approach`.
-2. **Propose the level** for the rest, as `design:levels` says, naming the factors and any floor, and wait for the user's confirmation where the harness running the agent takes confirmations. At level none, go to step 8.
+1. **Look for accepted designs** that decide any part of the change's approach, and link each. If they decide all of it and the change departs from none, state level none, naming them, as step 2 says, then go to step 8. A departure follows the rule for a changed approach in `design:approach`.
+2. **Judge the level** for the rest, as `design:levels` says, naming what the change is, its factors and any floor. At level none, say it in one line without asking, and go to step 8; at brief or full, wait for the user's confirmation where the harness running the agent takes confirmations.
 3. **Research to the level**, starting from what the code does today.
    - **brief**: the area's code, docs, contributor instructions and existing designs; a survey of existing libraries when the change adds general-purpose code; the checklist items the change touches.
    - **full**: all of that, then trace today's behaviour end to end, compare the options with prior art, survey packages as each stack checklist asks, read the area's incidents and legacy code, and list every dependent: consumers, subscribers, alerting and the readiness of what depends on the change.
@@ -17,9 +17,9 @@ Follow these steps for every change, before its first edit.
 6. **Review it independently.** A reviewer that didn't write it, such as another agent session, reads it with every convention the project selected as the main thing to check, looking for options never considered, missed failure modes and broken rules. Rate the findings as `dev:review` does when the project selects `dev`, and fix them. A brief gets one pass, and a second only if the approach changed. Review a full design on the most capable lane the project allows, and review what changed again.
 7. **Hand it to the user**: give the link and wait for their go, as `design:levels` says.
 8. **Build in steps** that each leave the project building and passing, each with acceptance cases from the design's tests, or stated in the pull request where the designs it follows have none that fit. Each pull request links each design it follows or departs from and updates the docs for what it shipped.
-9. **Keep it true.** When review or the build changes the approach, update the design first and list the change in the pull request for the user's acceptance, as `design:approach` says. When the work reveals a factor the level didn't count, stop and raise the level, as `design:levels` says.
+9. **Keep it true.** When review or the build changes the approach, update the design first and list the change in the pull request for the user's acceptance, as `design:approach` says. When the work turns out to meet a higher level's row, stop and raise the level, as `design:levels` says.
 10. **Mark it built** in the last step's pull request, linking the docs, as `design:approach` says.
 
 ## Check
 
-Check that the steps ran in order: the level confirmed before the first edit, research to the level, an independent review, the user's acceptance before code beyond a spike, each build step with its acceptance cases and docs, and the design marked built.
+Check that the level was stated before the first edit; at brief or full, that the steps ran in order: research to the level, full requirements accepted before the design, an independent review before the hand-over, and the user's confirmation of the level and acceptance before code beyond a spike; and at every level, that each build step had its acceptance cases and docs, and a design it finished was marked built.
