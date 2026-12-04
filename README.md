@@ -32,7 +32,7 @@ flowchart TB
 | 1 | The client loads `design`'s skills into the agent's session |
 | 2 | Another selected plugin may raise a floor or name where pages live, and a stack's `design-checklist` lists the decisions a design settles |
 | 3 | The agent judges none, brief or full, and writes the requirements and the design where the project keeps them |
-| 4 | Only the user confirms a brief or full level and accepts its pages; level none needs no confirmation. TJentic records it where it runs |
+| 4 | Only the user confirms a brief or full level and accepts its pages, and TJentic records both where it runs. Level none needs no confirmation |
 
 To start, select `design@tjentic` from the [tjentic marketplace](https://github.com/tjentic/marketplace) in both clients' project settings. Claude Code also installs it with `dev`, which depends on it; Codex installs no dependencies, so select it there yourself.
 
