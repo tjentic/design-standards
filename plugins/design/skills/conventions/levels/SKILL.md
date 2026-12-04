@@ -21,17 +21,20 @@ Judge a change by these factors, not by its size:
 
 | Level | When | Documents | Accepted |
 | --- | --- | --- | --- |
-| **none** | B1 yes, B2 to B5 no, and one obvious approach: a typo, a docs fix, a test, an internal refactor covered by tests, a bug whose cause and fix are clear. | None: the work item's title states the change, and the level proposal gives a one-line reason. | By confirming the level |
-| **brief** | A two-way door (B1 yes, B3 and B5 no) with B2 or B4 yes, or more than one reasonable approach: a new command or flag, a convention change in a publisher, a new module or dependency, a user-visible behaviour change. | One page, `designs/<change>.md`: the requirements, then the design | Once, the whole page |
-| **full** | A one-way door (B1 no, B3 yes or B5 yes); a new product, subsystem or crate structure; or several viable approaches with costly failure modes: a shared-database migration, a format others read across releases, a merge tool, removing a capability others use. | `designs/<change>/requirements.md`, then `designs/<change>/design.md` | The requirements first, then the design |
+| **none** | Small or routine work whose approach is clear, even with B2 or B4 yes: a story, a task, a typo, a docs fix, a test, a bug whose cause and fix are clear, a convention change or new flag with one obvious approach, an internal refactor covered by tests. | None: the work item's title states the change, and the level line gives a one-line reason. | Nothing to accept |
+| **brief** | A two-way door (B1 yes, B3 and B5 no) that is a new feature or product, a large refactor, or a decision big enough that the approach needs a page: a new subsystem, a new dependency others will build on, a user-visible behaviour change with several reasonable approaches. | One page, `designs/<change>.md`: the requirements, then the design | Once, the whole page |
+| **full** | A critical or hard-to-undo decision (B1 no, B3 yes or B5 yes); a new product or crate structure; or several viable approaches with costly failure modes: a shared-database migration, a format others read across releases, a merge tool, removing a capability others use. | `designs/<change>/requirements.md`, then `designs/<change>/design.md` | The requirements first, then the design |
 
 - Use exactly these three levels. A spike, research code in a scratch worktree at any stage, is never merged and is not a level.
 - Put requirements and designs where the project says, in its settings for the harness running the agent or its contributor instructions, or where a selected plugin names; otherwise in the repository's `designs/` folder. In a wiki or other outside place, put each under the feature or area it changes, following that place's templates and statuses.
 
 ### Choosing the level
 
-- Propose the level before the first edit, in one line naming the factors that decide it, at or above every floor. The user confirms or changes it. Where the harness running the agent takes proposals and confirmations, both go through it and only the user confirms. Without one, a level-none change proceeds unless the user objects, and accepting a brief or full page confirms its level.
-- A floor is a minimum level for a kind of work, set by a selected plugin or the project's settings. The user may lower the level for one change by saying so, through the harness where it takes confirmations. The user's word outranks the project's settings, and those outrank a plugin.
+- Judge the level yourself and say it before the first edit, in one line naming the deciding factors, at or above every floor. Designs are for features and big, critical decisions, so lean to none; never ask the user whether they want a design, and never wait for or ask confirmation of level none.
+- For a brief or full level, the user confirms or changes it. Where the harness running the agent takes proposals and confirmations, both go through it and only the user confirms. Without one, accepting the page confirms its level.
+- A floor is a minimum level for a kind of work, set by a selected plugin, such as a personal or work one, or the project's settings. Which work needs a design depends on the floors selected. The user may lower the level for one change by saying so, through the harness where it takes confirmations. The user's word outranks the project's settings, and those outrank a plugin.
+
+Source: Tommy, 1 Dec 2026 (tjentic/dev-standards#16, "A regular story whose implementation is clear needs no design"), restored 4 Dec 2026 after an agent wrote a brief for a small, settled convention.
 
 ### Acceptance
 
@@ -47,10 +50,11 @@ Judge a change by these factors, not by its size:
 
 ```text
 "Level none: a README typo; reverts cleanly."
-"Level brief: a new --json flag that scripts will read (B2)."
+"Level none: a new --json flag; the approach is clear."
+"Level brief: a new export feature with several reasonable approaches."
 "Raising to brief: the cache format turns out to be read by another repository (B2)."
 ```
 
 ## Check
 
-Check that the level was proposed with its factors, at or above every floor, and confirmed; that code beyond a spike followed acceptance; and that a document changed after acceptance, or a newly found factor, was dealt with before more code.
+Check that the level was stated with its factors and at or above every floor, and that it was confirmed only where it is brief or full, never asked at none; that code beyond a spike followed acceptance; and that a document changed after acceptance, or a newly found factor, was dealt with before more code.
