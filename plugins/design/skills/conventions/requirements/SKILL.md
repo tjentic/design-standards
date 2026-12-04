@@ -15,7 +15,7 @@ Owns the words "requirements" and "design", what a requirements page and a visio
   - **Non-goals**: what a reader might expect that is out.
   - **Constraints**, such as working without a harness, on Windows, or offline.
   - **Done when**: acceptance checks a person can observe, from which the design's tests come.
-  - **Blast radius and proposed level**, naming the factors in `design:levels`.
+  - **Blast radius and proposed level**, naming what the change is and the factors in `design:levels`.
   - **Links**: the work item, the vision lines it serves, any document it answers, and incidents.
   - **Open questions**, each with someone who will answer it.
 - Keep requirements to the what: modules, types, libraries and files belong to the design, unless a constraint forces one, such as "must stay Python until the cutover".
