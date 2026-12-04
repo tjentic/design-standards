@@ -21,7 +21,7 @@ Judge a change by what it is and by these factors:
 
 | Level | When | Documents | Accepted |
 | --- | --- | --- | --- |
-| **none** | Any two-way door (B1 yes, B3 and B5 no) outside the brief row, whoever depends on it (B2, B4): a story, a task, a typo, a docs fix, a test, a bug, a convention change, a new flag, an internal refactor covered by tests. | None: the work item's title states the change, and the level line gives a one-line reason. | Nothing to accept |
+| **none** | Any two-way door (B1 yes, B3 and B5 no) outside the brief and full rows, whoever depends on it (B2, B4): a story, a task, a typo, a docs fix, a test, a bug, a convention change, a new flag, an internal refactor covered by tests. | None: the work item's title states the change, and the level line gives a one-line reason. | Nothing to accept |
 | **brief** | A two-way door (B1 yes, B3 and B5 no) that is a new feature, a large refactor, or a change others will build on, with several reasonable approaches: a new subsystem, a new dependency, a new file format. | One page, `designs/<change>.md`: the requirements, then the design | Once, the whole page |
 | **full** | A critical or hard-to-undo decision (B1 no, B3 yes or B5 yes); a new product or crate structure; or several viable approaches with costly failure modes: a shared-database migration, a format others read across releases, a merge tool, removing a capability others use. | `designs/<change>/requirements.md`, then `designs/<change>/design.md` | The requirements first, then the design |
 

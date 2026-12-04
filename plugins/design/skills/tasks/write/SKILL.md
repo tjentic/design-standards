@@ -22,4 +22,4 @@ Follow these steps for every change, before its first edit.
 
 ## Check
 
-Check that the level was stated before the first edit; that at none the work went to step 8; and that at brief or full the steps ran in order: the level confirmed, research to the level, an independent review, the user's acceptance before code beyond a spike, each build step with its acceptance cases and docs, and the design marked built.
+Check that the level was stated before the first edit; at brief or full, that the level was confirmed, then research to the level, an independent review and the user's acceptance before code beyond a spike; and at every level, that each build step had its acceptance cases and docs, and a design it finished was marked built.
