@@ -32,7 +32,7 @@ Judge a change by what it is and by these factors:
 
 - Judge the level yourself from the table and state it in one line before the first edit, naming what the change is and its deciding factors, at or above every floor. At none, start without asking.
 - For a brief or full level, the user confirms or changes it. Where the harness running the agent takes proposals and confirmations, both go through it and only the user confirms. Without one, accepting the page confirms its level.
-- A floor is a minimum level for a kind of work, set by a selected plugin, such as a personal or work one, or the project's settings. An accepted design that decides a change's whole approach meets its floor. The user may lower the level for one change by saying so, through the harness where it takes confirmations. The user's word outranks the project's settings, and those outrank a plugin.
+- A floor is a minimum level for a kind of work, set by a selected plugin, such as a personal or work one, or the project's settings. An accepted design that decides a change's whole approach meets its floor. The user may raise or lower the level for one change by saying so, at any time, through the harness where it takes confirmations. The user's word outranks the project's settings, and those outrank a plugin.
 
 ### Acceptance
 
