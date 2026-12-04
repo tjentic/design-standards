@@ -44,7 +44,7 @@ Each skill lives in full in its own folder. A convention is a rule set, and a ta
 
 | Skill | Kind | What it covers |
 | --- | --- | --- |
-| [`design:levels`](plugins/design/skills/conventions/levels/SKILL.md) | Convention | None, brief or full by blast radius; where the pages live; who chooses; acceptance; changing level |
+| [`design:levels`](plugins/design/skills/conventions/levels/SKILL.md) | Convention | None, brief or full by what the change is and its blast radius; where the pages live; who chooses; acceptance; changing level |
 | [`design:requirements`](plugins/design/skills/conventions/requirements/SKILL.md) | Convention | The what and why of a change, and the vision |
 | [`design:approach`](plugins/design/skills/conventions/approach/SKILL.md) | Convention | The how: what a design contains at each level, its status, the docs each step updates, and freezing it once built |
 | [`design:write`](plugins/design/skills/tasks/write/SKILL.md) | Task | The procedure from level to built, with research scaled by level |

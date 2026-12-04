@@ -5,11 +5,11 @@ description: Use before the first edit of any change, to choose whether it needs
 
 # Design levels
 
-Owns how much requirements and design a change needs before code: the blast-radius test, the levels, where their documents live, who chooses the level, floors, acceptance and changing level.
+Owns how much requirements and design a change needs before code: the levels, the blast-radius factors, where their documents live, who chooses the level, floors, acceptance and changing level.
 
 ### Blast radius
 
-Judge a change by these factors, not by its size:
+Judge a change by what it is and by these factors:
 
 - **B1 Reversibility**: does `git revert` alone undo it, with no data changed, nothing published and nothing sent?
 - **B2 Dependents**: does anything outside the change's own code rely on what it changes, such as a command, flag, config key, file format, API, a convention every session loads, or another repository or team?
@@ -21,8 +21,8 @@ Judge a change by these factors, not by its size:
 
 | Level | When | Documents | Accepted |
 | --- | --- | --- | --- |
-| **none** | A two-way door (B1 yes, B3 and B5 no) that is small or routine work with a clear approach, with or without B2 or B4: a story, a task, a typo, a docs fix, a test, a bug whose cause and fix are clear, a convention change or new flag with one obvious approach, an internal refactor covered by tests. | None: the work item's title states the change, and the level line gives a one-line reason. | Nothing to accept |
-| **brief** | A two-way door (B1 yes, B3 and B5 no) that is a new feature, a large refactor, or a decision big enough that the approach needs a page: a new subsystem, a new dependency others will build on, a user-visible behaviour change with several reasonable approaches. | One page, `designs/<change>.md`: the requirements, then the design | Once, the whole page |
+| **none** | A two-way door (B1 yes, B3 and B5 no) whose approach is clear, whoever depends on it (B2, B4): a story, a task, a typo, a docs fix, a test, a bug whose cause and fix are clear, a convention change, a new flag, an internal refactor covered by tests. | None: the work item's title states the change, and the level line gives a one-line reason. | Nothing to accept |
+| **brief** | A two-way door (B1 yes, B3 and B5 no) that is a new feature or a large refactor, or a decision with several reasonable approaches that others will build on: a new subsystem, a new dependency, a user-visible behaviour change. | One page, `designs/<change>.md`: the requirements, then the design | Once, the whole page |
 | **full** | A critical or hard-to-undo decision (B1 no, B3 yes or B5 yes); a new product or crate structure; or several viable approaches with costly failure modes: a shared-database migration, a format others read across releases, a merge tool, removing a capability others use. | `designs/<change>/requirements.md`, then `designs/<change>/design.md` | The requirements first, then the design |
 
 - Use exactly these three levels. A spike, research code in a scratch worktree at any stage, is never merged and is not a level.
@@ -30,7 +30,7 @@ Judge a change by these factors, not by its size:
 
 ### Choosing the level
 
-- Judge the level yourself and state it in one line before the first edit, naming the deciding factors, at or above every floor. Choose none unless the change is a feature, a large refactor or a big, critical decision, and start work at none without asking.
+- Judge the level yourself from the table and state it in one line before the first edit, naming what the change is and its deciding factors, at or above every floor. At none, start without asking.
 - For a brief or full level, the user confirms or changes it. Where the harness running the agent takes proposals and confirmations, both go through it and only the user confirms. Without one, accepting the page confirms its level.
 - A floor is a minimum level for a kind of work, set by a selected plugin, such as a personal or work one, or the project's settings. The user may lower the level for one change by saying so, through the harness where it takes confirmations. The user's word outranks the project's settings, and those outrank a plugin.
 
@@ -42,17 +42,17 @@ Judge a change by these factors, not by its size:
 
 ### Changing level
 
-- When the work turns out to be a feature, a large refactor or a one-way door, stop and propose the higher level, naming what you found. Once it is confirmed, return to the first stage the new level needs that isn't accepted: a brief's requirements half becomes the full level's requirements page, accepted again on its own.
+- When the work turns out to meet a higher level's row, stop and propose that level, naming what you found. Once it is confirmed, return to the first stage the new level needs that isn't accepted: a brief's requirements half becomes the full level's requirements page, accepted again on its own.
 - Lower a level only with the user's confirmation; documents already accepted stay.
 - A changed approach at the same level keeps the level and updates the design, as `design:approach` says.
 
 ```text
 "Level none: a README typo; reverts cleanly."
-"Level none: a new --json flag; the approach is clear."
-"Level brief: a new export feature with several reasonable approaches."
+"Level none: a new --json flag scripts will read (B2); one clear approach."
+"Level brief: a new export feature with several reasonable formats others will build on (B2)."
 "Raising to full: the cache turns out to be data another repository reads across releases (B3)."
 ```
 
 ## Check
 
-Check that the level was stated with its factors and at or above every floor, and that it was confirmed only where it is brief or full, never asked at none; that code beyond a spike followed acceptance; and that a document changed after acceptance, or a newly found factor, was dealt with before more code.
+Check that the level was stated with its factors and at or above every floor, and that it was confirmed only where it is brief or full, never asked at a level first judged none; that code beyond a spike followed acceptance; and that a document changed after acceptance, or a newly found factor, was dealt with before more code.
