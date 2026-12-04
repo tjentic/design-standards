@@ -34,8 +34,6 @@ Judge a change by these factors, not by its size:
 - For a brief or full level, the user confirms or changes it. Where the harness running the agent takes proposals and confirmations, both go through it and only the user confirms. Without one, accepting the page confirms its level.
 - A floor is a minimum level for a kind of work, set by a selected plugin, such as a personal or work one, or the project's settings. Which work needs a design depends on the floors selected. The user may lower the level for one change by saying so, through the harness where it takes confirmations. The user's word outranks the project's settings, and those outrank a plugin.
 
-Source: Tommy, 1 Dec 2026 (tjentic/dev-standards#16, "A regular story whose implementation is clear needs no design"), restored 4 Dec 2026 after an agent wrote a brief for a small, settled convention.
-
 ### Acceptance
 
 - Before a brief or full design is accepted, do only research, spikes and the documents; code follows acceptance.
