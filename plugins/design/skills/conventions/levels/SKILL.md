@@ -55,4 +55,4 @@ Judge a change by what it is and by these factors:
 
 ## Check
 
-Check that the level was stated with its factors and at or above every floor, and that it was confirmed only where it is brief or full, never asked at a level first judged none; that code beyond a spike followed acceptance; and that a document changed after acceptance, or work found to meet a higher level's row, was dealt with before more code.
+Check that the level was stated with what the change is, its factors and every floor; that a first judgement of none was not asked about, and every brief or full level, raise and lowering was confirmed; that code beyond a spike followed acceptance; and that a document changed after acceptance, or work found to meet a higher level's row, was dealt with before more code.
