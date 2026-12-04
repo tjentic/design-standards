@@ -21,7 +21,7 @@ flowchart TB
     Skills -->|1 tells the agent the level, contents and procedure| Agent
     Layers -->|2 add floors, places and checklists| Agent
     Agent -->|3 states the level and writes any pages| Repo
-    User -->|4 confirms a brief or full level and accepts each page| Repo
+    User -->|4 confirms a brief or full level<br>and accepts each page| Repo
 
     classDef inside fill:#1F6FEB,stroke:#0B3D91,color:#FFFFFF
     classDef outside fill:#F2CC60,stroke:#9A6700,color:#1F2328
