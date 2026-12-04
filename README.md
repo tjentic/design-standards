@@ -20,8 +20,8 @@ flowchart TB
 
     Skills -->|1 tells the agent the level, contents and procedure| Agent
     Layers -->|2 add floors, places and checklists| Agent
-    Agent -->|3 proposes the level and writes the pages| Repo
-    User -->|4 confirms the level and accepts each page| Repo
+    Agent -->|3 states the level and writes any pages| Repo
+    User -->|4 confirms a brief or full level and accepts each page| Repo
 
     classDef inside fill:#1F6FEB,stroke:#0B3D91,color:#FFFFFF
     classDef outside fill:#F2CC60,stroke:#9A6700,color:#1F2328
@@ -32,11 +32,11 @@ flowchart TB
 | 1 | The client loads `design`'s skills into the agent's session |
 | 2 | Another selected plugin may raise a floor or name where pages live, and a stack's `design-checklist` lists the decisions a design settles |
 | 3 | The agent judges none, brief or full, and writes the requirements and the design where the project keeps them |
-| 4 | Only the user confirms a brief or full level and accepts a page, and never a level none; TJentic records it where it runs |
+| 4 | Only the user confirms a brief or full level and accepts its pages; level none needs no confirmation. TJentic records it where it runs |
 
 To start, select `design@tjentic` from the [tjentic marketplace](https://github.com/tjentic/marketplace) in both clients' project settings. Claude Code also installs it with `dev`, which depends on it; Codex installs no dependencies, so select it there yourself.
 
-Then ask for any change: the agent proposes its level before the first edit, and `design:write` takes it from there.
+Then ask for any change: the agent states its level before the first edit, and `design:write` takes it from there.
 
 ## Using the skills
 
@@ -60,4 +60,4 @@ This repository follows the [publisher layout](https://github.com/tjentic/plugin
 
 ## Contributing
 
-Follow the [plugin scope rule](https://github.com/tjentic/plugin-template/blob/main/plugins/template/skills/conventions/plugin-scope/SKILL.md) to decide whether something belongs here. Write each rule in full in its own skill, with its reason and its source.
+Follow the [plugin scope rule](https://github.com/tjentic/plugin-template/blob/main/plugins/template/skills/conventions/plugin-scope/SKILL.md) to decide whether something belongs here. Write each rule in full in its own skill, with its reason and source in the commit and pull request.
