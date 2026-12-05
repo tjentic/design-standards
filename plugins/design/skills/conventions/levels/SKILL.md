@@ -21,8 +21,8 @@ Judge a change by what it is and by these factors:
 
 | Level | When | Documents | Accepted |
 | --- | --- | --- | --- |
-| **none** | Any two-way door (B1 yes, B3 and B5 no) outside the brief and full rows, whoever depends on it (B2, B4): a story, a task, a typo, a docs fix, a test, a bug, a convention change, a new flag, an internal refactor covered by tests. | None: the work item's title states the change, and the level line gives a one-line reason. | Nothing to accept |
-| **brief** | A two-way door (B1 yes, B3 and B5 no) that is a new feature, a large refactor, or a change others will build on, with several reasonable approaches: a new subsystem, a new dependency, a new file format. | One page, `designs/<change>.md`: the requirements, then the design | Once, the whole page |
+| **none** | A story, a task, a bug, a fix, a typo, a docs fix, a test, a convention change, a new flag or an internal refactor that has one clear approach and is a two-way door (B1 yes, B3 and B5 no), whoever depends on it (B2, B4). | None: the work item's title states the change, and the level line gives a one-line reason. | Nothing to accept |
+| **brief** | A two-way door (B1 yes, B3 and B5 no) that is a new feature or a large refactor and needs research into several reasonable approaches: a new subsystem, a new dependency, a new file format. | One page, `designs/<change>.md`: the requirements, then the design | Once, the whole page |
 | **full** | A critical or hard-to-undo decision (B1 no, B3 yes or B5 yes); a new product or crate structure; or several viable approaches with costly failure modes: a shared-database migration, a format others read across releases, a merge tool, removing a capability others use. | `designs/<change>/requirements.md`, then `designs/<change>/design.md` | The requirements first, then the design |
 
 - Use exactly these three levels. A spike, research code in a scratch worktree at any stage, is never merged and is not a level.
@@ -49,10 +49,10 @@ Judge a change by what it is and by these factors:
 ```text
 "Level none: a README typo; reverts cleanly."
 "Level none: a new --json flag scripts will read (B2); one clear approach."
-"Level brief: a new export feature with several reasonable formats others will build on (B2)."
+"Level brief: a new export feature with several reasonable formats to compare."
 "Raising to full: the cache turns out to be data another repository reads across releases (B3)."
 ```
 
 ## Check
 
-Check that the level was stated with what the change is and its factors, at or above every floor unless the user lowered it; that a first judgement of none was not asked about, and every brief or full level, raise and lowering was confirmed; that at brief or full, code beyond a spike followed acceptance; and that a document changed after acceptance, or work found to meet a higher level's row, was dealt with before more code.
+Check that the level was stated with what the change is and its factors, at or above every floor unless the user lowered it; that a design was written only for work needing research into several approaches, that a first judgement of none was not asked about, and every brief or full level, raise and lowering was confirmed; that at brief or full, code beyond a spike followed acceptance; and that a document changed after acceptance, or work found to meet a higher level's row, was dealt with before more code.
