@@ -36,7 +36,7 @@ Owns what a design contains at each level, its status words, following accepted 
 ### Keeping it true
 
 - Until the design is built, when the approach changes, including through review, update the design and its change log before the code, and list the change in the pull request for the user's acceptance.
-- Each step's pull request updates the project's docs for what that step shipped, in the present tense, starting from the design's plan. The last step's sets the design to Built, linking those docs. A step that merges into a cutover's integration branch may leave its docs and design updates to the cutover step, which writes them all, so the stage pull requests don't each edit the design.
+- Each step's pull request updates the project's docs for what that step shipped, in the present tense, starting from the design's plan. The last step's sets the design to Built, linking those docs. A step that merges into a cutover's integration branch may leave its docs, delivery state and status to the cutover step, which writes them all, so the stage pull requests don't each edit the design. A change to the approach still reaches the design and its change log first.
 
 ### Once built
 
@@ -51,4 +51,4 @@ Step 3 merges: status Built, linking docs/sessions/README.md.
 
 ## Check
 
-Check that a design covers what its level needs, links its requirements without repeating them and has one of the five statuses; that each pull request links its designs and updated the docs; that an approach change reached the design before the code; and that a built design changed only by a link or typo fix.
+Check that a design covers what its level needs, links its requirements without repeating them and has one of the five statuses; that each pull request links its designs and updated the docs, unless it merges into a cutover's integration branch; that an approach change reached the design before the code; and that a built design changed only by a link or typo fix.
