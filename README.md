@@ -40,7 +40,7 @@ Then ask for any change: the agent states its level before the first edit, and `
 
 ## Using the skills
 
-Each skill lives in full in its own folder. A convention is a rule set, and a task is a procedure that needs judgement. A project's own instructions take precedence.
+Each skill lives in full in its own folder. A convention is a rule set, and a task is a procedure that needs judgement. A project's own instructions take precedence, except that no requirements or design page lives under `docs/`, as [`design:levels`](plugins/design/skills/conventions/levels/SKILL.md) says.
 
 | Skill | Kind | What it covers |
 | --- | --- | --- |
@@ -60,4 +60,4 @@ This repository follows the [publisher layout](https://github.com/tjentic/plugin
 
 ## Contributing
 
-Follow the [plugin scope rule](https://github.com/tjentic/plugin-template/blob/main/plugins/template/skills/conventions/plugin-scope/SKILL.md) to decide whether something belongs here. Write each rule in full in its own skill, with its reason and source in the commit and pull request.
+Follow the [plugin scope rule](https://github.com/tjentic/plugin-template/blob/main/plugins/template/skills/conventions/plugin-scope/SKILL.md) to decide whether something belongs here. Write each rule in full in its own skill, as [template:writing](https://github.com/tjentic/plugin-template/blob/main/plugins/template/skills/conventions/writing/SKILL.md) says, with its reason and source in the commit and pull request.

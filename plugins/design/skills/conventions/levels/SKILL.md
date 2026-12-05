@@ -26,7 +26,7 @@ Judge a change by what it is and by these factors:
 | **full** | A critical or hard-to-undo decision (B1 no, B3 yes or B5 yes); a new product or crate structure; or several viable approaches with costly failure modes: a shared-database migration, a format others read across releases, a merge tool, removing a capability others use. | `designs/<change>/requirements.md`, then `designs/<change>/design.md` | The requirements first, then the design |
 
 - Use exactly these three levels. A spike, research code in a scratch worktree at any stage, is never merged and is not a level.
-- Put requirements and designs where the project says, in its settings for the harness running the agent or its contributor instructions, or where a selected plugin names; otherwise in the repository's `designs/` folder. In a wiki or other outside place, put each under the feature or area it changes, following that place's templates and statuses.
+- Put requirements and designs where the project says, in its settings for the harness running the agent or its contributor instructions, or where a selected plugin names; otherwise in the repository's `designs/` folder. A place inside `docs/` doesn't count, whoever names it. In a wiki or other outside place, put each under the feature or area it changes, following that place's templates and statuses.
 
 ### Choosing the level
 
@@ -55,4 +55,4 @@ Judge a change by what it is and by these factors:
 
 ## Check
 
-Check that the level was stated with what the change is and its factors, at or above every floor unless the user lowered it; that a first judgement of none was not asked about, and every brief or full level, raise and lowering was confirmed; that at brief or full, code beyond a spike followed acceptance; and that a document changed after acceptance, or work found to meet a higher level's row, was dealt with before more code.
+Check that the level was stated with what the change is and its factors, at or above every floor unless the user lowered it; that a first judgement of none was not asked about, and every brief or full level, raise and lowering was confirmed; that each document lives in the place the project or a selected plugin names, otherwise in `designs/`, and never inside `docs/`; that at brief or full, code beyond a spike followed acceptance; and that a document changed after acceptance, or work found to meet a higher level's row, was dealt with before more code.
