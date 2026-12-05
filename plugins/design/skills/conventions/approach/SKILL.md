@@ -16,7 +16,7 @@ Owns what a design contains at each level, its status words, following accepted 
   - **What could go wrong**: each risk and what is done about it, covering load on consumers, alerting, unknown subscribers, readiness of what depends on it, re-runs and partial failure, and writes that destroy good data.
   - **The tests**: the acceptance cases, each something to observe, mapped to a "done when" line of the requirements.
   - **Running it**: prerequisites, the steps for each environment, their order and the rollback.
-  - **The delivery**: the steps or pull requests, each with its state and acceptance cases.
+  - **The delivery**: the steps or pull requests, each with its state, acceptance cases, what it needs, its base branch and the one cutover. Use an integration branch only when merging steps into the default branch would ship a half-built replacement.
   - **The checklist answers**, as below.
   - **The open questions**, each with someone who will answer it.
   - **The status and change log**: the status, a dated line for each change to the approach, and a closing line saying what was not verified and when the code was read. Review passes go in the pull request.
@@ -36,7 +36,7 @@ Owns what a design contains at each level, its status words, following accepted 
 ### Keeping it true
 
 - Until the design is built, when the approach changes, including through review, update the design and its change log before the code, and list the change in the pull request for the user's acceptance.
-- Each step's pull request updates the project's docs for what that step shipped, in the present tense, starting from the design's plan. The last step's sets the design to Built, linking those docs.
+- Each step's pull request updates the project's docs for what that step shipped, in the present tense, starting from the design's plan. The last step's sets the design to Built, linking those docs. A step that merges into a cutover's integration branch may leave its docs and design updates to the cutover step, which writes them all, so the stage pull requests don't each edit the design.
 
 ### Once built
 
