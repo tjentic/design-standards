@@ -16,7 +16,7 @@ Owns what a design contains at each level, its status words, following accepted 
   - **What could go wrong**: each risk and what is done about it, covering load on consumers, alerting, unknown subscribers, readiness of what depends on it, re-runs and partial failure, and writes that destroy good data.
   - **The tests**: the acceptance cases, each something to observe, mapped to a "done when" line of the requirements.
   - **Running it**: prerequisites, the steps for each environment, their order and the rollback.
-  - **The delivery**: the steps or pull requests, each with its state, acceptance cases, what it needs, its base branch and the one cutover. Use an integration branch when merging steps into the default branch would ship a half-built replacement, or when the user reviews the work as a batch before it reaches the default branch.
+  - **The delivery**: the steps or pull requests, each with its state, acceptance cases, what it needs and its base branch, and the delivery names its cutover, the pull request that brings the work to the default branch. Use an integration branch when merging steps into the default branch would ship a half-built replacement, or when the user reviews the work as a batch before it reaches the default branch.
   - **The checklist answers**, as below.
   - **The open questions**, each with someone who will answer it.
   - **The status and change log**: the status, a dated line for each change to the approach, and a closing line saying what was not verified and when the code was read. Review passes go in the pull request.
@@ -36,7 +36,7 @@ Owns what a design contains at each level, its status words, following accepted 
 ### Keeping it true
 
 - Until the design is built, when the approach changes, including through review, update the design and its change log before the code, and list the change in the pull request for the user's acceptance.
-- Each step's pull request updates the project's docs for what that step shipped, in the present tense, starting from the design's plan. The last step's sets the design to Built, linking those docs. A step that merges into a cutover's integration branch may leave its docs, delivery state and status to the cutover step, which writes them all, so the stage pull requests don't each edit the design. A change to the approach still reaches the design and its change log first.
+- Each step's pull request updates the project's docs for what that step shipped, in the present tense, starting from the design's plan. The last step's sets the design to Built, linking those docs. A step that merges into an integration branch may leave its docs, delivery state and status to the cutover, which writes them all. A change to the approach still reaches the design and its change log first, and the cutover pull request lists every such change for the user's acceptance.
 
 ### Once built
 
@@ -51,4 +51,4 @@ Step 3 merges: status Built, linking docs/sessions/README.md.
 
 ## Check
 
-Check that a design covers what its level needs, links its requirements without repeating them and has one of the five statuses; that each pull request links its designs and updated the docs, unless it merges into a cutover's integration branch; that an approach change reached the design before the code; and that a built design changed only by a link or typo fix.
+Check that a design covers what its level needs, links its requirements without repeating them and has one of the five statuses; that each pull request links its designs and updated the docs, unless it merges into an integration branch, and that the cutover wrote what the stages left to it; that an approach change reached the design before the code; and that a built design changed only by a link or typo fix.
