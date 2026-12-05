@@ -40,7 +40,7 @@ Then ask for any change: the agent states its level before the first edit, and `
 
 ## Using the skills
 
-Each skill lives in full in its own folder. A convention is a rule set, and a task is a procedure that needs judgement. A project's own instructions take precedence.
+Each skill lives in full in its own folder. A convention is a rule set, and a task is a procedure that needs judgement. A project's own instructions take precedence, except that no design lives under `docs/`.
 
 | Skill | Kind | What it covers |
 | --- | --- | --- |
