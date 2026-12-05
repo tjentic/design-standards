@@ -11,7 +11,7 @@ Owns what a design contains at each level, its status words, following accepted 
 
 - A full design covers each of these in plain words, with a reason beside every part, rule and decision, laid out as the project's documentation convention says:
   - **The boundary**: what is inside the change, what is outside it, and what it talks to.
-  - **The plan**: the mechanism, with each rule and why it holds, in the present tense, as the system works once built.
+  - **The plan**: the mechanism, with each rule and why it holds, in the present tense, as the system works once built. It includes a diagram of the parts and what moves between them, drawn as the project's documentation convention says, for example `documentation:diagram`.
   - **The decisions**: each marked decided or undecided, with the options considered, which was chosen, rejected or dropped and why, and what was given up.
   - **What could go wrong**: each risk and what is done about it, covering load on consumers, alerting, unknown subscribers, readiness of what depends on it, re-runs and partial failure, and writes that destroy good data.
   - **The tests**: the acceptance cases, each something to observe, mapped to a "done when" line of the requirements.
@@ -21,7 +21,7 @@ Owns what a design contains at each level, its status words, following accepted 
   - **The open questions**, each with someone who will answer it.
   - **The status and change log**: the status, a dated line for each change to the approach, and a closing line saying what was not verified and when the code was read. Review passes go in the pull request.
 - Link the requirements, which alone state the why.
-- Keep a full design to about ten pages, splitting a larger one into sub-designs. A brief is one page of about 80 lines: a table of facts, the requirements, the approach, a decisions table only for real choices, the tests and any risks, with a glossary or numbered sections only where it needs them.
+- Keep a full design to about ten pages, splitting a larger one into sub-designs. A brief is one page of about 80 lines: a table of facts, the requirements, the approach, a diagram of the approach, a decisions table only for real choices, the tests and any risks, with a glossary or numbered sections only where it needs them.
 - Answer, in the design, the design checklist of every plugin the repository selects, such as `rust:design-checklist`. A brief answers the items the change touches, one line each, and says "unchanged" for the rest in one line. A full design answers every item or says why it doesn't apply.
 
 ### Status
@@ -51,4 +51,4 @@ Step 3 merges: status Built, linking docs/sessions/README.md.
 
 ## Check
 
-Check that a design covers what its level needs, links its requirements without repeating them and has one of the five statuses; that each pull request links its designs and updated the docs; that an approach change reached the design before the code; and that a built design changed only by a link or typo fix.
+Check that a design covers what its level needs, links its requirements without repeating them has its diagram and has one of the five statuses; that each pull request links its designs and updated the docs; that an approach change reached the design before the code; and that a built design changed only by a link or typo fix.
