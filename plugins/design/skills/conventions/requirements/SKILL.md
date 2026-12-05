@@ -32,7 +32,7 @@ Problem: the status command prints only text, so the shell prompt parses it and 
 Goals: a script reads the session state without parsing prose.
 Non-goals: a stable schema for every field.
 Done when: `mytool status --json | jq .state` prints the state; the text output is unchanged.
-Level: brief (a new JSON output for the status command, with several reasonable formats, and scripts will depend on the one chosen, B2).
+Level: brief (a new JSON output for the status command, with several reasonable formats to research).
 Design, not requirements: "Add a serde_json Serialize impl to SessionView".
 ```
 
