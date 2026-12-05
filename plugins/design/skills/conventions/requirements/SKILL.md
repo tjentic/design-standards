@@ -28,12 +28,12 @@ Owns the words "requirements" and "design", what a requirements page and a visio
 - Change the vision only by its owner's dated decision. It has no design status.
 
 ```text
-Problem: the status command prints only text, so the shell prompt parses it and breaks on every wording change.
-Goals: a script reads the session state without parsing prose.
-Non-goals: a stable schema for every field.
-Done when: `mytool status --json | jq .state` prints the state; the text output is unchanged.
-Level: brief (a new JSON output for the status command, with several reasonable formats to research).
-Design, not requirements: "Add a serde_json Serialize impl to SessionView".
+Problem: reports can only be read in the tool, so analysts retype them into spreadsheets.
+Goals: an analyst opens a report in their own tools without retyping it.
+Non-goals: importing edited reports back.
+Done when: `mytool export report-1` writes a file that opens in a spreadsheet with every column intact.
+Level: brief (a new export feature with several candidate file formats to research; reverts cleanly, B1).
+Design, not requirements: "Add a csv crate and an Exporter trait".
 ```
 
 ## Check

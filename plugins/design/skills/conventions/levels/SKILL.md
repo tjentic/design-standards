@@ -49,10 +49,10 @@ Judge a change by what it is and by these factors:
 ```text
 "Level none: a README typo; reverts cleanly."
 "Level none: a new --json flag scripts will read (B2); one clear approach."
-"Level brief: a new export feature with several reasonable formats to compare."
+"Level brief: a new export feature with several candidate formats to research; reverts cleanly (B1)."
 "Raising to full: the cache turns out to be data another repository reads across releases (B3)."
 ```
 
 ## Check
 
-Check that the level was stated with what the change is and its factors, at or above every floor unless the user lowered it; that a brief no floor or user required was written only for work needing research into several approaches, that a first judgement of none was not asked about, and every brief or full level, raise and lowering was confirmed; that at brief or full, code beyond a spike followed acceptance; and that a document changed after acceptance, or work found to meet a higher level's row, was dealt with before more code.
+Check that the level was stated with what the change is and its factors, at or above every floor unless the user lowered it; that a brief no floor or user required was written only for a new feature or large refactor needing research into several approaches, that a first judgement of none was not asked about, and every brief or full level, raise and lowering was confirmed; that at brief or full, code beyond a spike followed acceptance; and that a document changed after acceptance, or work found to meet a higher level's row, was dealt with before more code.
