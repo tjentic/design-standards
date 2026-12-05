@@ -36,7 +36,7 @@ Owns what a design contains at each level, its status words, following accepted 
 ### Keeping it true
 
 - Until the design is built, when the approach changes, including through review, update the design and its change log before the code, and list the change in the pull request for the user's acceptance.
-- Each step's pull request updates the project's docs for what that step shipped, in the present tense, starting from the design's plan. The last step's sets the design to Built, linking those docs. A step that merges into an integration branch may leave its docs, delivery state and status to the pull request that brings the branch to the default branch, which writes them all and sets the design to Built. A change to the approach is still made in the design first and accepted with its step's pull request, as `design:levels` says.
+- Each step's pull request updates the project's docs for what that step shipped, in the present tense, starting from the design's plan. The last step's sets the design to Built, linking those docs. With an integration branch, its steps may leave their docs, delivery state and status to the cutover pull request, which writes them, and only the cutover sets the design to Built, and only when it completes the last step.
 
 ### Once built
 
