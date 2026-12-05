@@ -16,7 +16,7 @@ Owns what a design contains at each level, its status words, following accepted 
   - **What could go wrong**: each risk and what is done about it, covering load on consumers, alerting, unknown subscribers, readiness of what depends on it, re-runs and partial failure, and writes that destroy good data.
   - **The tests**: the acceptance cases, each something to observe, mapped to a "done when" line of the requirements.
   - **Running it**: prerequisites, the steps for each environment, their order and the rollback.
-  - **The delivery**: the steps or pull requests, each with its state, acceptance cases, what it needs, its base branch and the one cutover. Use an integration branch only when merging steps into the default branch would ship a half-built replacement.
+  - **The delivery**: the steps or pull requests, each with its state, acceptance cases, what it needs, its base branch and the one cutover. Use an integration branch when merging steps into the default branch would ship a half-built replacement, or when the user reviews the work as a batch before it reaches the default branch.
   - **The checklist answers**, as below.
   - **The open questions**, each with someone who will answer it.
   - **The status and change log**: the status, a dated line for each change to the approach, and a closing line saying what was not verified and when the code was read. Review passes go in the pull request.
