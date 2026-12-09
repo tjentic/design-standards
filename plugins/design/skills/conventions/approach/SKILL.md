@@ -16,7 +16,7 @@ Owns what a design contains at each level, its status words, following accepted 
   - **What could go wrong**: each risk and what is done about it, covering load on consumers, alerting, unknown subscribers, readiness of what depends on it, re-runs and partial failure, and writes that destroy good data.
   - **The tests**: the acceptance cases, each something to observe, mapped to a "done when" line of the requirements.
   - **Running it**: prerequisites, the steps for each environment, their order and the rollback.
-  - **The delivery**: the steps or pull requests, each with its state, acceptance cases, what it needs and its base branch.
+  - **The delivery**: the steps, and the pull requests only where `dev:pull-requests`' split test holds or the user splits it, each with its state, acceptance cases and what it needs, and each pull request its base branch.
   - **The checklist answers**, as below.
   - **The open questions**, each with someone who will answer it.
   - **The status and change log**: the status, a dated line for each change to the approach, and a closing line saying what was not verified and when the code was read. Review passes go in the pull request.
@@ -36,7 +36,7 @@ Owns what a design contains at each level, its status words, following accepted 
 ### Keeping it true
 
 - Until the design is built, when the approach changes, including through review, update the design and its change log before the code, and list the change in the pull request for the user's acceptance.
-- Each step's pull request updates the project's docs for what that step shipped, in the present tense, starting from the design's plan. The pull request that completes the last step sets the design to Built, linking those docs: the cutover's, when the last step goes through an integration branch. Steps that merge into an integration branch may leave their docs, delivery state and status to the cutover pull request, which writes them. A change to the approach is still made in the design first and accepted with its step's pull request, as `design:levels` says.
+- Each step updates the project's docs for what it shipped, in the present tense, starting from the design's plan, in the pull request that holds the step. The pull request that completes the last step sets the design to Built, linking those docs: the cutover's, when the last step goes through an integration branch. Where a split lands pull requests in an integration branch, they may leave their docs, delivery state and status to the cutover pull request, which writes them and alone sets Built. A design counts as built only once the pull request that sets Built merges. A change to the approach is still made in the design first and accepted with its step's pull request, as `design:levels` says.
 
 ### Once built
 
@@ -45,7 +45,7 @@ Owns what a design contains at each level, its status words, following accepted 
 
 ```text
 Brief: "Rust checklist: error-handling: a new SerializeError variant; the rest unchanged."
-Step 2 of 3 merges: it updates docs/sessions/README.md; the status stays Accepted.
+For a split change, step 2 of 3 merges: it updates docs/sessions/README.md; the status stays Accepted.
 Step 3 merges: status Built, linking docs/sessions/README.md.
 ```
 
