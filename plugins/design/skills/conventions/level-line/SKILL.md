@@ -9,7 +9,7 @@ metadata:
 
 Owns the line that states a change's level before its first edit.
 
-- Before the first edit of any change, judge its level as [design:levels](../levels/SKILL.md) says and state it in one line, naming what the change is and its deciding factors, at or above every floor.
+- Before the first edit of any change, judge its level as [design:levels](../levels/SKILL.md) says and state it in one line, naming what the change is and its deciding factors.
 - At none, start without asking.
 
 ```text
