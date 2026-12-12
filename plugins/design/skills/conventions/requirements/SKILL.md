@@ -1,6 +1,6 @@
 ---
 name: requirements
-description: Use when writing or reviewing the what and why of a change or a product, a requirements page or a vision page.
+description: "Use when writing or reviewing requirements, acceptance criteria or a vision page: the what and why of a change or product."
 ---
 
 # Requirements

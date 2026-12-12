@@ -1,6 +1,6 @@
 ---
 name: approach
-description: Use when writing or reviewing a design, the how of a change, or when checking its status, keeping it true while it is built and what happens to it and the docs once built.
+description: Use when writing, reviewing or updating a design, checking its status, or building or finishing code that follows an accepted design.
 ---
 
 # Design approach
