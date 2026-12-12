@@ -8,7 +8,7 @@ description: Use to take a change from its level through requirements and design
 Follow these steps for every change, before its first edit.
 
 1. **Look for accepted designs** that decide any part of the change's approach, and link each. If they decide all of it and the change departs from none, state level none, naming them, as step 2 says, then go to step 8. A departure follows the rule for a changed approach in `design:approach`.
-2. **Judge the level** for the rest, as `design:levels` says, naming what the change is, its factors and any floor. At level none, say it in one line without asking, and go to step 8; at brief or full, wait for the user's confirmation where the project provides a way to take them, as `design:levels` says.
+2. **Judge the level** for the rest, as `design:levels` says, naming what the change is, its factors and any floor. At level none, say it in one line without asking, and go to step 8; at brief or full, wait for the user's confirmation through the confirmation channel where there is one, as `design:levels` says.
 3. **Research to the level**, starting from what the code does today.
    - **brief**: the area's code, docs, contributor instructions and existing designs; the candidate approaches compared; a survey of existing libraries when the change adds general-purpose code; the checklist items the change touches.
    - **full**: all of that, then trace today's behaviour end to end, compare the options with prior art, survey packages as each stack checklist asks, read the area's incidents and legacy code, and list every dependent: consumers, subscribers, alerting and the readiness of what depends on the change.
