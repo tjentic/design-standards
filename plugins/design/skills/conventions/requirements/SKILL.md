@@ -13,7 +13,7 @@ Owns the words "requirements" and "design", what a requirements page and a visio
   - **Who it's for**: the users, readers or consumers affected.
   - **Goals**, as outcomes someone can observe.
   - **Non-goals**: what a reader might expect that is out.
-  - **Constraints**, such as working without a harness, on Windows, or offline.
+  - **Constraints**, such as working on Windows or offline.
   - **Done when**: acceptance checks a person can observe, from which the design's tests come.
   - **Blast radius and proposed level**, naming what the change is and the factors in `design:levels`.
   - **Links**: the work item, the vision lines it serves, any document it answers, and incidents.

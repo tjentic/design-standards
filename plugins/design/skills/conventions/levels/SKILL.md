@@ -15,7 +15,7 @@ Judge a change by what it is and by these factors:
 - **B2 Dependents**: does anything outside the change's own code rely on what it changes, such as a command, flag, config key, file format, API, a convention every session loads, or another repository or team?
 - **B3 Shared data**: does it write, migrate or delete data that others read, or that can't be rebuilt?
 - **B4 Reach**: does it reach people or systems before a person reviews it, such as production, every session through a plugin pin, or other teams' CI?
-- **B5 Control**: does it change who or what may do what, such as permissions, credentials, merge authority or a harness's gates?
+- **B5 Control**: does it change who or what may do what, such as permissions, credentials, merge authority or an agent tool's gates?
 
 ### Levels
 
@@ -26,18 +26,18 @@ Judge a change by what it is and by these factors:
 | **full** | A critical or hard-to-undo decision (B1 no, B3 yes or B5 yes); a new product or crate structure; or several viable approaches with costly failure modes: a shared-database migration, a format others read across releases, a merge tool, removing a capability others use. | `designs/<change>/requirements.md`, then `designs/<change>/design.md` | The requirements first, then the design |
 
 - Use exactly these three levels. A spike, research code in a scratch worktree at any stage, is never merged and is not a level.
-- Put requirements and designs where the project says, in its settings for the harness running the agent or its contributor instructions, or where a selected plugin names; otherwise in the repository's `designs/` folder. In a wiki or other outside place, put each under the feature or area it changes, following that place's templates and statuses.
+- Put requirements and designs where the project says, in its agent settings or its contributor instructions, or where a selected plugin names; otherwise in the repository's `designs/` folder. In a wiki or other outside place, put each under the feature or area it changes, following that place's templates and statuses.
 
 ### Choosing the level
 
 - Judge the level yourself from the table and state it in one line before the first edit, naming what the change is and its deciding factors, at or above every floor. At none, start without asking.
-- For a brief or full level, the user confirms or changes it. Where the harness running the agent takes proposals and confirmations, both go through it and only the user confirms. Without one, accepting the page confirms its level.
-- A floor is a minimum level for a kind of work, set by a selected plugin, such as a personal or work one, or the project's settings. An accepted design that decides a change's whole approach meets its floor. The user may raise or lower the level for one change by saying so, at any time, through the harness where it takes confirmations. The user's word outranks the project's settings, and those outrank a plugin.
+- For a brief or full level, the user confirms or changes it. Where the agent's tooling takes proposals and confirmations, both go through it and only the user confirms. Without one, accepting the page confirms its level.
+- A floor is a minimum level for a kind of work, set by a selected plugin, such as a personal or work one, or the project's settings. An accepted design that decides a change's whole approach meets its floor. The user may raise or lower the level for one change by saying so, at any time, through the agent's tooling where it takes confirmations. The user's word outranks the project's settings, and those outrank a plugin.
 
 ### Acceptance
 
 - Before a brief or full design is accepted, do only research, spikes and the documents; code follows acceptance.
-- Only the user accepts a document, and only that acceptance sets Accepted. Where the harness records acceptance, its record names exactly the content accepted, and the page's status row mirrors it; otherwise acceptance is the user's explicit go.
+- Only the user accepts a document, and only that acceptance sets Accepted. Where the agent's tooling records acceptance, its record names exactly the content accepted, and the page's status row mirrors it; otherwise acceptance is the user's explicit go.
 - Changed accepted requirements return to Proposed until the user accepts them again. A change to an accepted design during the build goes in its change log and the pull request, and the user accepts it with that pull request.
 
 ### Changing level
