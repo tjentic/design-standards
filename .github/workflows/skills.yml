@@ -12,5 +12,8 @@ jobs:
       - uses: tjentic/plugin-template@c93af70659c4f4d65852863942482768e4949d39
         with:
           select: |
+            agent
+            dev
             documentation
+            github
             template
