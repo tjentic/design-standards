@@ -1,6 +1,6 @@
 ---
 name: level-line
-description: Use before the first edit of any change, to state its design level in one line.
+description: Use when starting any change, before its first edit, to state its design level in one line.
 metadata:
   always-on: true
 ---
