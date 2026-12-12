@@ -47,9 +47,6 @@ Judge a change by what it is and by these factors:
 - A changed approach at the same level keeps the level and updates the design, as `design:approach` says.
 
 ```text
-"Level none: a README typo; reverts cleanly."
-"Level none: a new --json flag scripts will read (B2); one clear approach."
-"Level brief: a new export feature with several candidate formats to research; reverts cleanly (B1)."
 "Raising to full: the cache turns out to be data another repository reads across releases (B3)."
 ```
 
