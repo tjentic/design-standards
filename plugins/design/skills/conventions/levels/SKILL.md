@@ -1,6 +1,6 @@
 ---
 name: levels
-description: Use before the first edit of any change, to choose whether it needs no design, a brief or a full design, where its documents live, when they count as accepted, and when the level changes mid-work.
+description: Use when starting any change, before its first edit, to choose whether it needs no design, a brief or a full design, and again whenever its level may change mid-work.
 ---
 
 # Design levels

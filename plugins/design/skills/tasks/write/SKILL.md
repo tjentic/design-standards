@@ -1,6 +1,6 @@
 ---
 name: write
-description: Use to take a change from its level through requirements and design, independent review and the user's acceptance, then build it in steps that document what shipped.
+description: Use when starting or resuming any change, to take it from its level through requirements, design, review and acceptance, then build it in steps that document what shipped.
 ---
 
 # Write requirements and a design
