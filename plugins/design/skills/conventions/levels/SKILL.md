@@ -30,7 +30,7 @@ Judge a change by what it is and by these factors:
 
 ### Choosing the level
 
-- Judge the level yourself from the table and state it in one line before the first edit, naming what the change is and its deciding factors, at or above every floor. At none, start without asking.
+- Judge the level yourself from the table, at or above every floor, and state it as [design:level-line](../level-line/SKILL.md) says.
 - For a brief or full level, the user confirms or changes it. Where the project's instructions or a selected plugin provide a confirmation channel, such as a command or client feature, proposals and confirmations both go through it and only the user confirms. Without one, accepting the page confirms its level.
 - A floor is a minimum level for a kind of work, set by a selected plugin, such as a personal or work one, or the project's settings. An accepted design that decides a change's whole approach meets its floor. The user may raise or lower the level for one change by saying so, at any time, through the confirmation channel where there is one. The user's word outranks the project's settings, and those outrank a plugin.
 
@@ -55,4 +55,4 @@ Judge a change by what it is and by these factors:
 
 ## Check
 
-Check that the level was stated with what the change is and its factors, at or above every floor unless the user lowered it; that a brief no floor or user required was written only for a new feature or large refactor needing research into several approaches, that a first judgement of none was not asked about, and every brief or full level, raise and lowering was confirmed; that at brief or full, code beyond a spike followed acceptance; and that a document changed after acceptance, or work found to meet a higher level's row, was dealt with before more code.
+Check that the level was at or above every floor unless the user lowered it; that a brief no floor or user required was written only for a new feature or large refactor needing research into several approaches, that a first judgement of none was not asked about, and every brief or full level, raise and lowering was confirmed; that at brief or full, code beyond a spike followed acceptance; and that a document changed after acceptance, or work found to meet a higher level's row, was dealt with before more code.
