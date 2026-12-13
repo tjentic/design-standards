@@ -36,7 +36,7 @@ Judge a change by what it is and by these factors:
 
 ### Acceptance
 
-- Before a brief or full design is accepted, do only research, spikes and the documents; code follows acceptance.
+- Before a brief or full design is first accepted, do only research, spikes and the documents; code follows acceptance.
 - Only the user accepts a document, and only that acceptance sets Accepted. Where the confirmation channel records acceptance, its record names exactly the content accepted, and the page's status row mirrors it; otherwise acceptance is the user's explicit go.
 - A requirements page or design whose requirements or approach change after acceptance returns to Proposed, and its pull request lists the change. Code that follows the change waits until the user accepts it again; other code goes on.
 
@@ -52,4 +52,4 @@ Judge a change by what it is and by these factors:
 
 ## Check
 
-Check that the level was at or above every floor unless the user lowered it; that a brief no floor or user required was written only for a new feature, large refactor or story with many design choices, needing research into several approaches, that a first judgement of none was not asked about, and every brief or full level, raise and lowering was confirmed; that at brief or full, code beyond a spike followed acceptance; and that a document changed after acceptance, or work found to meet a higher level's row, was dealt with before more code.
+Check that the level was at or above every floor unless the user lowered it; that a brief no floor or user required was written only for a new feature, large refactor or story with many design choices, needing research into several approaches, that a first judgement of none was not asked about, and every brief or full level, raise and lowering was confirmed; that at brief or full, code beyond a spike followed acceptance; that a document changed after acceptance was accepted again before code that follows the change; and that work found to meet a higher level's row was dealt with before more code.
