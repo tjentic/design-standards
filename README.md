@@ -34,7 +34,7 @@ flowchart TB
 | 3 | The agent judges none, brief or full, and writes the requirements and the design where the project keeps them |
 | 4 | Only the user confirms a brief or full level and accepts its pages, and TJentic records both where it runs. Level none needs no confirmation |
 
-To start, select `design@tjentic` from the [tjentic marketplace](https://github.com/tjentic/marketplace) in both clients' project settings. Claude Code also installs it with `dev`, which depends on it; Codex installs no dependencies, so select it there yourself.
+To start, select `design@tjentic` from the [tjentic marketplace](https://github.com/tommystandards/marketplace) in both clients' project settings. Claude Code also installs it with `dev`, which depends on it; Codex installs no dependencies, so select it there yourself.
 
 Then ask for any change: the agent states its level before the first edit, and `design:write` takes it from there.
 
@@ -57,8 +57,8 @@ Each skill lives in full in its own folder. A convention is a rule set, and a ta
 
 ## Layout
 
-This repository follows the [publisher layout](https://github.com/tjentic/plugin-template#how-a-publisher-is-laid-out). The `design` plugin lives at `plugins/design/`, with conventions in `skills/conventions/` and the task in `skills/tasks/`. Both plugin manifests list both folders. CI runs the plugin-template check on every change.
+This repository follows the [publisher layout](https://github.com/tommystandards/plugin-template#how-a-publisher-is-laid-out). The `design` plugin lives at `plugins/design/`, with conventions in `skills/conventions/` and the task in `skills/tasks/`. Both plugin manifests list both folders. CI runs the plugin-template check on every change.
 
 ## Contributing
 
-Follow the [plugin scope rule](https://github.com/tjentic/plugin-template/blob/main/plugins/template/skills/conventions/plugin-scope/SKILL.md) to decide whether something belongs here. Write each rule in full in its own skill, with its reason and source in the commit and pull request.
+Follow the [plugin scope rule](https://github.com/tommystandards/plugin-template/blob/main/plugins/template/skills/conventions/plugin-scope/SKILL.md) to decide whether something belongs here. Write each rule in full in its own skill, with its reason and source in the commit and pull request.
