@@ -18,7 +18,7 @@ Follow these steps for every change, before its first edit.
 7. **Hand it to the user**: give the link and wait for their go, as `design:levels` says.
 8. **Build in steps** that each leave the project building and passing, each with acceptance cases from the design's tests, or stated in the pull request where the designs it follows have none that fit. Each pull request links each design it follows and updates the docs as `design:approach` says. Steps are an order of work inside one pull request unless `dev:pull-requests`' split test holds, or without `dev` unless the user splits them. Where they are split, how the pull requests are split and based is the rule of `dev:pull-requests` when the project selects `dev`, and an integration branch is for when merging those pull requests into the default branch would ship a half-built replacement, or when the user reviews the work as a batch. Its cutover is the pull request that brings it to the default branch.
 9. **Keep it true.** When review or the build changes the requirements or the approach, rewrite the page first so it states the current plan, and list the change in the pull request; code following it waits for the user's acceptance, as `design:levels` says. When the work turns out to meet a higher level's row, stop and raise the level, as `design:levels` says.
-10. **Delete it once built**, as `design:approach` says.
+10. **Delete it** in the pull request that completes the last step, as `design:approach` says.
 
 ## Check
 
