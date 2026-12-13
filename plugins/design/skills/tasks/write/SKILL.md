@@ -7,7 +7,7 @@ description: Use when starting or resuming any change, to take it from its level
 
 Follow these steps for every change, before its first edit.
 
-1. **Look for accepted designs** that decide any part of the change's approach, and link each. If they decide all of it and the change departs from none, state level none, naming them, as step 2 says, then go to step 8. A departure rewrites that design as `design:approach` says, for acceptance as `design:levels` says.
+1. **Look for accepted designs** that decide any part of the change's approach, and link each. If they decide all of it and the change departs from none, state level none, naming them, as step 2 says, then go to step 8. A departure is judged in step 2, then rewrites that design as `design:approach` says, for acceptance as `design:levels` says.
 2. **Judge the level** for the rest as `design:levels` says, and state it as `design:level-line` says. At level none, go to step 8; at brief or full, wait for the user's confirmation through the confirmation channel where there is one, as `design:levels` says.
 3. **Research to the level**, starting from what the code does today.
    - **brief**: the area's code, docs, contributor instructions and existing designs; the candidate approaches compared; a survey of existing libraries when the change adds general-purpose code; the checklist items the change touches.

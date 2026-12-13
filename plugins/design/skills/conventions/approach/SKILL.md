@@ -43,12 +43,12 @@ Owns what a design is and contains at each level, its status words, following ac
 ### Once built
 
 - Each step, in the pull request that holds it, updates the design's delivery state, where it records one, and the project's docs for what it shipped, in the present tense, starting from the design's plan. Where a split lands pull requests in an integration branch, they may leave their docs and delivery state to the cutover pull request.
-- The pull request that completes the last step, or the cutover's when the last step goes through an integration branch, deletes the design and its requirements page once the docs state how it works, how to run and roll it back, and any why their reader needs. It removes every link to them in the repository, repointing a citation that must stay, such as a vision decision's source, to a commit. A requirements page that sub-designs share goes with the last of them to be built or abandoned.
+- The pull request that completes the last step, or the cutover's when the last step goes through an integration branch, deletes the design and its requirements page once the docs state how it works, how to run and roll it back, and any why their reader needs. It removes every link to them in the repository, repointing a citation that must stay, such as a vision decision's source, to a commit on the default branch. A requirements page that sub-designs share goes with the last of them to be built or abandoned.
 - A design counts as built once that pull request merges. A change to the requirements or approach before then restores and rewrites the page for acceptance as `design:levels` says.
-- Delete a requirements page or design abandoned before it is built, and every link to it in the repository.
-- In a wiki or other outside place, retire the page as that place's rules say instead of deleting it.
+- Delete a requirements page or design abandoned before it is built, and its links as above.
+- In a wiki or other outside place, retire a built or abandoned page as that place's rules say instead of deleting it, marking it retired where they say nothing.
 - Give a later change to what was built its own design where its level needs one, starting from the docs.
-- Treat a requirements page or design still marked Built, Superseded or Withdrawn as neither accepted nor followed. In the repository, delete it and its links as above, once the docs hold what a completing pull request needs.
+- Start from the docs, not from a retired page or one still marked Built, Superseded or Withdrawn. In the repository, delete the latter as a built or abandoned page is deleted above.
 
 ```text
 Brief: "Rust checklist: error-handling: a new SerializeError variant; the rest unchanged."
