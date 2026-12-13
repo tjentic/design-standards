@@ -34,7 +34,7 @@ Owns what a design is and contains at each level, its status words, following ac
 ### Following accepted designs
 
 - Follow and link every accepted design that decides part of the change's approach, and judge what they leave undecided by `design:levels`. A change that follows them and needs no design for the rest is built without a new design or go.
-- Link, in every pull request, each design the change follows, at a commit.
+- Link, in every pull request, each design the change follows, at a commit, or at its version where it lives outside the repository.
 
 ### Changing the plan
 
@@ -43,10 +43,11 @@ Owns what a design is and contains at each level, its status words, following ac
 ### Once built
 
 - Each step, in the pull request that holds it, updates the design's delivery state and the project's docs for what it shipped, in the present tense, starting from the design's plan. Where a split lands pull requests in an integration branch, they may leave their docs and delivery state to the cutover pull request.
-- The pull request that completes the last step deletes the design and its requirements page, with every link to them in the repository, once the docs state how it works and any why their reader needs: the cutover's, when the last step goes through an integration branch. A requirements page that sub-designs share goes with the last of them to be built or abandoned.
+- The pull request that completes the last step deletes the design and its requirements page, with every link to them in the repository, once the docs state how it works and any why their reader needs: the cutover's, when the last step goes through an integration branch. A requirements page that sub-designs share goes with the last of them to be built or abandoned. The design counts as built once that pull request merges; an approach change before then restores and rewrites it, and code following the change waits for the user's acceptance.
 - Delete a requirements page or design abandoned before it is built, and every link to it in the repository.
 - In a wiki or other outside place, retire the page as that place's rules say instead of deleting it.
 - Give a later change to what was built its own design where its level needs one, starting from the docs.
+- Treat a design still marked Built, Superseded or Withdrawn as neither accepted nor followed, and delete it once the docs cover it.
 
 ```text
 Brief: "Rust checklist: error-handling: a new SerializeError variant; the rest unchanged."
