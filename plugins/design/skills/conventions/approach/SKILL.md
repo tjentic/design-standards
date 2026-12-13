@@ -8,7 +8,7 @@ description: Use when writing, reviewing or updating a design, checking its stat
 Owns what a design is and contains at each level, its status words, following accepted designs, changing it before it is built, the docs each step updates, and deleting it once built.
 
 - A design is the plan of how a change will work, written before the build for the user to read and accept. Write it as a requirements page is written: plain prose and tables, in the present tense, as the system will work once built.
-- State only the current plan. A design holds no change log, no list of designs it departs from and no reversed or superseded marks; Git history keeps the old text.
+- State only the current plan. A design holds no change log, no list of designs it departs from and no reversed or superseded marks.
 
 ### Contents
 
@@ -38,14 +38,15 @@ Owns what a design is and contains at each level, its status words, following ac
 
 ### Changing the plan
 
-- When the approach changes before the design is built, including through review or a change that departs from it, rewrite the design so it states the current plan, before the code, and list the change in the pull request for the user's acceptance.
+- When the approach changes before the design is built, including through review or a change that departs from it, rewrite the design so it states the current plan, before the code, and list the change in the pull request for the user's acceptance, as `design:levels` says.
 
 ### Once built
 
 - Each step updates the project's docs for what it shipped, in the present tense, starting from the design's plan, in the pull request that holds the step. Where a split lands pull requests in an integration branch, they may leave their docs to the cutover pull request.
-- The pull request that completes the last step deletes the design and its requirements page, once the docs state how it works: the cutover's, when the last step goes through an integration branch.
+- The pull request that completes the last step deletes the design, and every link to it, once the docs state how it works and any why their reader needs: the cutover's, when the last step goes through an integration branch. It deletes the requirements page too, once no unbuilt sub-design uses it.
+- Delete a requirements page or design abandoned before it is built.
+- In a wiki or other outside place, retire the page as that place's rules say instead of deleting it.
 - Give a later change to what was built its own design where its level needs one, starting from the docs.
-- Delete a design abandoned before it is built, with its requirements page.
 
 ```text
 Brief: "Rust checklist: error-handling: a new SerializeError variant; the rest unchanged."
@@ -55,4 +56,4 @@ Step 3 merges: docs/sessions/README.md says how sessions work, and designs/sessi
 
 ## Check
 
-Check that a design covers what its level needs, states only the current plan with no change log or record of earlier approaches, links its requirements without repeating them and is Proposed or Accepted; that each pull request links the designs it follows and, unless it merges into an integration branch, updated the docs; that an integration branch's final pull request wrote what its steps left to it; that an approach change reached the design before the code; and that the pull request completing a design deleted it and its requirements page.
+Check that a design covers what its level needs, states only the current plan with no change log or record of earlier approaches, links its requirements without repeating them and is Proposed or Accepted; that each pull request links the designs it follows and, unless it merges into an integration branch, updated the docs; that an integration branch's final pull request wrote what its steps left to it; that an approach change reached the design before the code; and that the pull request completing a design deleted it, its links and any requirements page no unbuilt sub-design uses.
