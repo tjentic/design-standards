@@ -34,7 +34,7 @@ Owns what a design is and contains at each level, its status words, following ac
 ### Following accepted designs
 
 - Follow and link every accepted design that decides part of the change's approach, and judge what they leave undecided by `design:levels`. A change that follows them and needs no design for the rest is built without a new design or go.
-- Link, in every pull request, each design the change follows, at a commit, or at its version where it lives outside the repository.
+- Link, in every pull request, each design the change follows.
 
 ### Changing the plan
 
@@ -42,13 +42,10 @@ Owns what a design is and contains at each level, its status words, following ac
 
 ### Once built
 
-- Each step, in the pull request that holds it, updates the design's delivery state, where it records one, and the project's docs for what it shipped, in the present tense, starting from the design's plan. Where a split lands pull requests in an integration branch, they may leave their docs and delivery state to the cutover pull request.
-- The pull request that completes the last step, or the cutover's when the last step goes through an integration branch, deletes the design and its requirements page once the docs state how it works, how to run and roll it back, and any why their reader needs. It removes every link to them in the repository, repointing a citation that must stay, such as a vision decision's source, to a commit on the default branch. A requirements page that sub-designs share goes with the last of them to be built or abandoned.
-- A design counts as built once that pull request merges. A change to the requirements or approach before then restores and rewrites the page for acceptance as `design:levels` says.
-- Delete a requirements page or design abandoned before it is built, and its links as above.
-- In a wiki or other outside place, retire a built or abandoned page as that place's rules say instead of deleting it, marking it retired where they say nothing.
+- Each step updates the project's docs for what it shipped, in the present tense, starting from the design's plan, in the pull request that holds the step. Where a split lands pull requests in an integration branch, they may leave their docs to the cutover pull request.
+- The pull request that completes the last step, the cutover's when it goes through an integration branch, deletes the design and its requirements page once the docs say how it works, and removes every link to them.
+- Delete a design abandoned before it is built, with its requirements page and links.
 - Give a later change to what was built its own design where its level needs one, starting from the docs.
-- Start from the docs, not from a retired page or one still marked Built, Superseded or Withdrawn. In the repository, delete the latter as a built or abandoned page is deleted above.
 
 ```text
 Brief: "Rust checklist: error-handling: a new SerializeError variant; the rest unchanged."
@@ -58,4 +55,4 @@ Step 3 merges: docs/sessions/README.md says how sessions work, and designs/sessi
 
 ## Check
 
-Check that a design covers what its level needs, states only the current plan with no change log or record of earlier approaches, links its requirements without repeating them and is Proposed or Accepted; that each pull request links the designs it follows and, unless it merges into an integration branch, updated the docs; that an integration branch's final pull request wrote what its steps left to it; that an approach change reached the design before the code; and that the pull request completing a design deleted it, its links and any requirements page no unbuilt sub-design uses, or retired it where it lives outside the repository.
+Check that a design covers what its level needs, states only the current plan with no change log or record of earlier approaches, links its requirements without repeating them and is Proposed or Accepted; that each pull request links the designs it follows and, unless it merges into an integration branch, updated the docs; that an integration branch's final pull request wrote what its steps left to it; that an approach change reached the design before the code; and that the pull request completing a design deleted it, its requirements page and the links to them.
