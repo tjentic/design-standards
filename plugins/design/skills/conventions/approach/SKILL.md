@@ -34,7 +34,7 @@ Owns what a design is and contains at each level, its status words, following ac
 ### Following accepted designs
 
 - Follow and link every accepted design that decides part of the change's approach, and judge what they leave undecided by `design:levels`. A change that follows them and needs no design for the rest is built without a new design or go.
-- Link, in every pull request, each design the change follows.
+- Link, in every pull request, each design the change follows, at a commit.
 
 ### Changing the plan
 
@@ -43,8 +43,8 @@ Owns what a design is and contains at each level, its status words, following ac
 ### Once built
 
 - Each step updates the project's docs for what it shipped, in the present tense, starting from the design's plan, in the pull request that holds the step. Where a split lands pull requests in an integration branch, they may leave their docs to the cutover pull request.
-- The pull request that completes the last step deletes the design, and every link to it, once the docs state how it works and any why their reader needs: the cutover's, when the last step goes through an integration branch. It deletes the requirements page too, once no unbuilt sub-design uses it.
-- Delete a requirements page or design abandoned before it is built.
+- The pull request that completes the last step deletes the design, and every link to it in the repository, once the docs state how it works and any why their reader needs: the cutover's, when the last step goes through an integration branch. It deletes the requirements page too, once no unbuilt sub-design uses it.
+- Delete a requirements page or design abandoned before it is built, and every link to it in the repository.
 - In a wiki or other outside place, retire the page as that place's rules say instead of deleting it.
 - Give a later change to what was built its own design where its level needs one, starting from the docs.
 
@@ -56,4 +56,4 @@ Step 3 merges: docs/sessions/README.md says how sessions work, and designs/sessi
 
 ## Check
 
-Check that a design covers what its level needs, states only the current plan with no change log or record of earlier approaches, links its requirements without repeating them and is Proposed or Accepted; that each pull request links the designs it follows and, unless it merges into an integration branch, updated the docs; that an integration branch's final pull request wrote what its steps left to it; that an approach change reached the design before the code; and that the pull request completing a design deleted it, its links and any requirements page no unbuilt sub-design uses.
+Check that a design covers what its level needs, states only the current plan with no change log or record of earlier approaches, links its requirements without repeating them and is Proposed or Accepted; that each pull request links the designs it follows and, unless it merges into an integration branch, updated the docs; that an integration branch's final pull request wrote what its steps left to it; that an approach change reached the design before the code; and that the pull request completing a design deleted it, its links and any requirements page no unbuilt sub-design uses, or retired it where it lives outside the repository.

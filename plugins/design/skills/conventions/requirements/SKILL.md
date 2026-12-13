@@ -20,7 +20,7 @@ Owns the words "requirements" and "design", what a requirements page and a visio
   - **Open questions**, each with someone who will answer it.
 - Keep requirements to the what: modules, types, libraries and files belong to the design, unless a constraint forces one, such as "must stay Python until the cutover".
 - Fit a full level's requirements on two pages. A brief's are the first half of its page, a few bullets under each part.
-- Requirements take the status words of `design:approach`, are accepted as `design:levels` says, and are deleted with their design once it is built.
+- Requirements take the status words of `design:approach`, are accepted as `design:levels` says, and are deleted as `design:approach` says.
 
 ### The vision
 
