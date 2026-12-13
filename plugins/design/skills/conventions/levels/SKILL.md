@@ -38,7 +38,7 @@ Judge a change by what it is and by these factors:
 
 - Before a brief or full design is accepted, do only research, spikes and the documents; code follows acceptance.
 - Only the user accepts a document, and only that acceptance sets Accepted. Where the confirmation channel records acceptance, its record names exactly the content accepted, and the page's status row mirrors it; otherwise acceptance is the user's explicit go.
-- A requirements page or design whose requirements or approach change after acceptance returns to Proposed, and its pull request lists the change. Code follows the change only once the user accepts it again.
+- A requirements page or design whose requirements or approach change after acceptance returns to Proposed, and its pull request lists the change. Code that follows the change waits until the user accepts it again; other code goes on.
 
 ### Changing level
 
