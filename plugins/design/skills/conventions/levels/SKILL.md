@@ -25,7 +25,7 @@ Judge a change by what it is and by these factors:
 | **brief** | A new feature or a large refactor that is a two-way door (B1 yes, B3 and B5 no) and needs research into several reasonable approaches: a new subsystem, or a feature whose dependency or file format has several candidates. | One page, `designs/<change>.md`: the requirements, then the design | Once, the whole page |
 | **full** | A new feature or larger with a critical or hard-to-undo decision (B1 no, B3 yes or B5 yes); a new product or crate structure; or several viable approaches with costly failure modes: a shared-database migration, a format others read across releases, a merge tool, removing a capability others use. | `designs/<change>/requirements.md`, then `designs/<change>/design.md` | The requirements first, then the design |
 
-- Brief and full apply only to a new feature or larger: a feature, a new subsystem, a new product or crate structure, a large refactor. They never apply to a story, task, bug or fix, whatever its blast radius.
+- Brief and full apply only to a new feature or larger: a feature, a new subsystem, a new product or crate structure, a large refactor. They apply to a story, task, bug or fix, whatever its blast radius, only where the user asks for a design or a floor requires one.
 - Use exactly these three levels. A spike, research code in a scratch worktree at any stage, is never merged and is not a level.
 - Put requirements and designs where the project says, in its agent settings or its contributor instructions, or where a selected plugin names; otherwise in the repository's `designs/` folder. In a wiki or other outside place, put each under the feature or area it changes, following that place's templates and statuses.
 
